@@ -1,0 +1,6 @@
+title = "sol-tracer"
+[extend]
+useDefault = true
+[[allowlists]]
+description = "cache/ holds public on-chain RPC responses; base58 account keys trip the generic-api-key rule"
+paths = ['''^cache/''']
