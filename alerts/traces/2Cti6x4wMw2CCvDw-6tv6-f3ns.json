@@ -1,0 +1,1420 @@
+{
+  "generated": "2026-11-30 11:27:34 ET",
+  "disclaimer": "Investigation aid only. Does not guarantee safety or authorize any action.",
+  "title": "Auto-trace from alert 2Cti6x4w\u2026E2mxrRrq",
+  "seed": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+  "seed_kind": "address",
+  "params": {
+    "max_hops": 1,
+    "fanout": 8,
+    "max_sigs": 80,
+    "min_sol": 0.05,
+    "min_token": 10.0,
+    "rpc": "https://api.mainnet-beta.solana.com",
+    "since": null,
+    "until": null
+  },
+  "sources": [],
+  "notes": [
+    "Started automatically by monitor.py after an alert. Alert only; no action taken."
+  ],
+  "stats": {
+    "transfers": 86,
+    "expanded": [
+      "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns"
+    ],
+    "skipped_sinks": [],
+    "not_expanded": [
+      "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+      "DKYiurDc3LizGuGANroduzc7ZDeBcET3WMeTWuoNAabJ"
+    ],
+    "sig_counts": {
+      "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns": 80
+    },
+    "rpc_calls": 104,
+    "cache_hits": 0,
+    "missing_txs": [],
+    "warnings": [],
+    "window": {
+      "from": "2026-11-30 03:06:25 UTC",
+      "to": "2026-11-30 16:01:35 UTC"
+    }
+  },
+  "inflows_to_seed": {
+    "USDC": 9397.426731000001
+  },
+  "outflows_from_seed": {
+    "USDC": 5066.40518
+  },
+  "endpoints": {
+    "cex": [],
+    "bridges": [],
+    "wallets": [
+      {
+        "address": "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "USDC",
+        "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "amount": 5038.391604,
+        "signatures": [
+          "5cMVCr8Wag1XxEfTKJqocGwaugJX57Ss6rjj8dUcPJKeSA6Qi8nB2H4yTAX8jTerQQ1KFtQmn5uDHhNUqLYm4ZYj",
+          "47YEwYNCRsJ1fV4Xsg5SKEqxy861hWZSeMAqpGU5vg4PQETiqXiWPThBjMs8vzLQA8wRKGMBa85Gpn4nbuy6tGCi"
+        ],
+        "first_time": 1796045570,
+        "hop": 0
+      },
+      {
+        "address": "DKYiurDc3LizGuGANroduzc7ZDeBcET3WMeTWuoNAabJ",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "USDC",
+        "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "amount": 26.0,
+        "signatures": [
+          "5Ar4A7YjqhZvNczvUEnDwoEyWTzu2rb5oSoUcBGznFzduQf5XX4UZ8EKRZf1qYKqniXG5pHy8QckQpR2yLvY7w46"
+        ],
+        "first_time": 1796049162,
+        "hop": 0
+      },
+      {
+        "address": "HLiKU9fYAXXRFY7pRGj677f6HmqiSCKFA9NE1MFdKNRU",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "USDC",
+        "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "amount": 1.013576,
+        "signatures": [
+          "zGiXCQN8JZSyou1j942zJiRQwZbPkRUy2PgrLAMz2F8ZChNoY27cj1ynA5Ymk7JVdpZUikmAeKHjM3JSK3RT5H2"
+        ],
+        "first_time": 1796011797,
+        "hop": 0
+      },
+      {
+        "address": "8h13R55U978DQxnxmqkSscRNbY4g9B8cqKTGd3nQFY5r",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "USDC",
+        "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "amount": 1.0,
+        "signatures": [
+          "DP6abXDnccB6jvfMYN8HbEiJCajiNTeGY7YSj9KWH5YkhHfZxYcbspmmkAx2sWwEdiJSC4xmf79KG4ZtZx36NFb"
+        ],
+        "first_time": 1796049982,
+        "hop": 0
+      }
+    ]
+  },
+  "transfers": [
+    {
+      "signature": "41bHE8LNhzr7g6h1V9ivxVoLHgVo9CVR8Ba6LdEkcDKSUtiXdEjSKnV2z5sT1wi9SCntc3LuTbw537VJb9vnPCU4",
+      "time": "2026-11-30 03:06:25 UTC",
+      "block_time": 1796007985,
+      "slot": 475604447,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 93.306739,
+      "from": "3uxNepDbmkDNq6JhRja5Z8QwbTrfmkKP8AKZV5chYDGG",
+      "to": "55SKKWAk9DVjBkmoVv9a1zAz6BsLEup3vzGz5WnTwCfJ",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "41bHE8LNhzr7g6h1V9ivxVoLHgVo9CVR8Ba6LdEkcDKSUtiXdEjSKnV2z5sT1wi9SCntc3LuTbw537VJb9vnPCU4",
+      "time": "2026-11-30 03:06:25 UTC",
+      "block_time": 1796007985,
+      "slot": 475604447,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 93.306739,
+      "from": "55SKKWAk9DVjBkmoVv9a1zAz6BsLEup3vzGz5WnTwCfJ",
+      "to": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "zGiXCQN8JZSyou1j942zJiRQwZbPkRUy2PgrLAMz2F8ZChNoY27cj1ynA5Ymk7JVdpZUikmAeKHjM3JSK3RT5H2",
+      "time": "2026-11-30 04:09:57 UTC",
+      "block_time": 1796011797,
+      "slot": 475622277,
+      "asset": "Hj3avy8d4k1skU3aScok7VWxEQSw6Bchuu5C9oV6vNz5",
+      "symbol": "Hj3a\u2026vNz5",
+      "amount": 0.906896,
+      "from": "GMyBYbxhxRG6XLpjM5Ju39ohdem54UUPkTdKx1RSwUy6",
+      "to": "HLiKU9fYAXXRFY7pRGj677f6HmqiSCKFA9NE1MFdKNRU",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "zGiXCQN8JZSyou1j942zJiRQwZbPkRUy2PgrLAMz2F8ZChNoY27cj1ynA5Ymk7JVdpZUikmAeKHjM3JSK3RT5H2",
+      "time": "2026-11-30 04:09:57 UTC",
+      "block_time": 1796011797,
+      "slot": 475622277,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00207408,
+      "from": "CMYpAsJ5AcijYPudBbABeuQyoatAMyPKo2ZmGpvGA4TS",
+      "to": "HLiKU9fYAXXRFY7pRGj677f6HmqiSCKFA9NE1MFdKNRU",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "zGiXCQN8JZSyou1j942zJiRQwZbPkRUy2PgrLAMz2F8ZChNoY27cj1ynA5Ymk7JVdpZUikmAeKHjM3JSK3RT5H2",
+      "time": "2026-11-30 04:09:57 UTC",
+      "block_time": 1796011797,
+      "slot": 475622277,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00151384,
+      "from": "GMyBYbxhxRG6XLpjM5Ju39ohdem54UUPkTdKx1RSwUy6",
+      "to": "DvNqeyLJKNkrUawYdwkuFw8uLABAurD2qVgDDoZF5s3D",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "zGiXCQN8JZSyou1j942zJiRQwZbPkRUy2PgrLAMz2F8ZChNoY27cj1ynA5Ymk7JVdpZUikmAeKHjM3JSK3RT5H2",
+      "time": "2026-11-30 04:09:57 UTC",
+      "block_time": 1796011797,
+      "slot": 475622277,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1.013576,
+      "from": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "to": "HLiKU9fYAXXRFY7pRGj677f6HmqiSCKFA9NE1MFdKNRU",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "4t4DRka5LnsRMZDmw5Z55JZiJni9HBg8bFuarYrMQKDNCDWxXdA64uiAykkLLHyb31AQNZRnnFt2qpzNgyDReRLP",
+      "time": "2026-11-30 06:35:12 UTC",
+      "block_time": 1796020512,
+      "slot": 475663004,
+      "asset": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+      "symbol": "J1to\u2026GCPn",
+      "amount": 14.329761953,
+      "from": "B1APWwdtjj9rVXnK4uSKVuZuRUVXigd2Rdu2F7J8NPMb",
+      "to": "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "4t4DRka5LnsRMZDmw5Z55JZiJni9HBg8bFuarYrMQKDNCDWxXdA64uiAykkLLHyb31AQNZRnnFt2qpzNgyDReRLP",
+      "time": "2026-11-30 06:35:12 UTC",
+      "block_time": 1796020512,
+      "slot": 475663004,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00907288,
+      "from": "B1APWwdtjj9rVXnK4uSKVuZuRUVXigd2Rdu2F7J8NPMb",
+      "to": "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "4t4DRka5LnsRMZDmw5Z55JZiJni9HBg8bFuarYrMQKDNCDWxXdA64uiAykkLLHyb31AQNZRnnFt2qpzNgyDReRLP",
+      "time": "2026-11-30 06:35:12 UTC",
+      "block_time": 1796020512,
+      "slot": 475663004,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 913.682399,
+      "from": "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+      "to": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "zmjARQptFdiAFc5Jhp2E8X8oSyf71SF6GS7SrDXTCsUurCHFs13MKLxzWrXUQHqt4x6JroBzSjxyjgYe972VURS",
+      "time": "2026-11-30 06:58:20 UTC",
+      "block_time": 1796021900,
+      "slot": 475669468,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 2287.270636,
+      "from": "FPUqspsUG5ZudHfi1dPhp8DSYjU5nZCGXzqw9EdzZEGV",
+      "to": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "5Zvy5dd94BRfZtpLTUx1tFaFLcRJdMYkZEQREQeXLsNbDWWKoXBwyu3uqq9ezQrW7vR9TQBETZXVmE7ZuFxqPhA7",
+      "time": "2026-11-30 12:45:14 UTC",
+      "block_time": 1796042714,
+      "slot": 475766757,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 2.377124,
+      "from": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "to": "9DrvZvyWh1HuAoZxvYWMvkf2XCzryCpGgHqrMjyDWpmo",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "36WkpuqK5yHfTuKe4SZUBMnMhBfE3eKdaNrkJXxgMkuFGk8qcNA6h4UELN5CWa9EqUXiQynmmoyHeXrKcNxjdzxr",
+      "time": "2026-11-30 12:46:50 UTC",
+      "block_time": 1796042810,
+      "slot": 475767204,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 9.999999,
+      "from": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "to": "9DrvZvyWh1HuAoZxvYWMvkf2XCzryCpGgHqrMjyDWpmo",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "4jzN5Cz1ZF6jgLU6CqvBfj2Gn5anvnfDvH3nP2y6birhXeuwFVbCnqYN5q8S8SzY3itGXBYF5caoYQrmzUmoJSZ1",
+      "time": "2026-11-30 12:48:18 UTC",
+      "block_time": 1796042898,
+      "slot": 475767610,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 6.732911,
+      "from": "9DrvZvyWh1HuAoZxvYWMvkf2XCzryCpGgHqrMjyDWpmo",
+      "to": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "47YEwYNCRsJ1fV4Xsg5SKEqxy861hWZSeMAqpGU5vg4PQETiqXiWPThBjMs8vzLQA8wRKGMBa85Gpn4nbuy6tGCi",
+      "time": "2026-11-30 13:32:50 UTC",
+      "block_time": 1796045570,
+      "slot": 475780068,
+      "asset": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+      "symbol": "J1to\u2026GCPn",
+      "amount": 14.329764646,
+      "from": "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+      "to": "3PnKoxgtKiGJVyRWc2idTdFTVgdJ4vep5TX5vfHcGaGf",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "47YEwYNCRsJ1fV4Xsg5SKEqxy861hWZSeMAqpGU5vg4PQETiqXiWPThBjMs8vzLQA8wRKGMBa85Gpn4nbuy6tGCi",
+      "time": "2026-11-30 13:32:50 UTC",
+      "block_time": 1796045570,
+      "slot": 475780068,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00907288,
+      "from": "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+      "to": "3PnKoxgtKiGJVyRWc2idTdFTVgdJ4vep5TX5vfHcGaGf",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "47YEwYNCRsJ1fV4Xsg5SKEqxy861hWZSeMAqpGU5vg4PQETiqXiWPThBjMs8vzLQA8wRKGMBa85Gpn4nbuy6tGCi",
+      "time": "2026-11-30 13:32:50 UTC",
+      "block_time": 1796045570,
+      "slot": 475780068,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00148844,
+      "from": "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+      "to": "ESDTNadQq2mF2ehJx3zRvSSc9nR27qh4er6877ZWYjba",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "47YEwYNCRsJ1fV4Xsg5SKEqxy861hWZSeMAqpGU5vg4PQETiqXiWPThBjMs8vzLQA8wRKGMBa85Gpn4nbuy6tGCi",
+      "time": "2026-11-30 13:32:50 UTC",
+      "block_time": 1796045570,
+      "slot": 475780068,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 975.093259,
+      "from": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "to": "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "3VWg9vTVYVHK1FdfumdwqNmgvzDXmrTC1nyQhsqEgGwU4CyXvNcYv2ngvJaDoETv63VJeyA5cr5oiYX6hkQzeEf",
+      "time": "2026-11-30 13:33:56 UTC",
+      "block_time": 1796045636,
+      "slot": 475780368,
+      "asset": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "symbol": "5Y8N\u2026cxp5",
+      "amount": 4.271947083,
+      "from": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "to": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "3VWg9vTVYVHK1FdfumdwqNmgvzDXmrTC1nyQhsqEgGwU4CyXvNcYv2ngvJaDoETv63VJeyA5cr5oiYX6hkQzeEf",
+      "time": "2026-11-30 13:33:56 UTC",
+      "block_time": 1796045636,
+      "slot": 475780368,
+      "asset": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "symbol": "5Y8N\u2026cxp5",
+      "amount": 4.271947083,
+      "from": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "to": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "3VWg9vTVYVHK1FdfumdwqNmgvzDXmrTC1nyQhsqEgGwU4CyXvNcYv2ngvJaDoETv63VJeyA5cr5oiYX6hkQzeEf",
+      "time": "2026-11-30 13:33:56 UTC",
+      "block_time": 1796045636,
+      "slot": 475780368,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 5.000014,
+      "from": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX",
+      "to": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "3VWg9vTVYVHK1FdfumdwqNmgvzDXmrTC1nyQhsqEgGwU4CyXvNcYv2ngvJaDoETv63VJeyA5cr5oiYX6hkQzeEf",
+      "time": "2026-11-30 13:33:56 UTC",
+      "block_time": 1796045636,
+      "slot": 475780368,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 5.000014,
+      "from": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "to": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5cMVCr8Wag1XxEfTKJqocGwaugJX57Ss6rjj8dUcPJKeSA6Qi8nB2H4yTAX8jTerQQ1KFtQmn5uDHhNUqLYm4ZYj",
+      "time": "2026-11-30 13:47:44 UTC",
+      "block_time": 1796046464,
+      "slot": 475784249,
+      "asset": "BULKoNSGzxtCqzwTvg5hFJg8fx6dqZRScyXe5LYMfxrn",
+      "symbol": "BULK\u2026fxrn",
+      "amount": 87.951075653,
+      "from": "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+      "to": "FPYAaHeM1PFKSj2u1F8q23tCpG9H3TLfVDbd8aJ739fS",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "5cMVCr8Wag1XxEfTKJqocGwaugJX57Ss6rjj8dUcPJKeSA6Qi8nB2H4yTAX8jTerQQ1KFtQmn5uDHhNUqLYm4ZYj",
+      "time": "2026-11-30 13:47:44 UTC",
+      "block_time": 1796046464,
+      "slot": 475784249,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00907288,
+      "from": "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+      "to": "FPYAaHeM1PFKSj2u1F8q23tCpG9H3TLfVDbd8aJ739fS",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "5cMVCr8Wag1XxEfTKJqocGwaugJX57Ss6rjj8dUcPJKeSA6Qi8nB2H4yTAX8jTerQQ1KFtQmn5uDHhNUqLYm4ZYj",
+      "time": "2026-11-30 13:47:44 UTC",
+      "block_time": 1796046464,
+      "slot": 475784249,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00148844,
+      "from": "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+      "to": "J9NvF938qo1cNC4TqJEJ3rCpsrhUrDcW2E5tfqsTc5fE",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "5cMVCr8Wag1XxEfTKJqocGwaugJX57Ss6rjj8dUcPJKeSA6Qi8nB2H4yTAX8jTerQQ1KFtQmn5uDHhNUqLYm4ZYj",
+      "time": "2026-11-30 13:47:44 UTC",
+      "block_time": 1796046464,
+      "slot": 475784249,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 4063.298345,
+      "from": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "to": "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "4oYCnRiEcj8kEvsGetKtgspFQEVKjdsyDnUk5f2bvhWfUmEZf8FcZsqPYsfYRmwLLuAKQEJ9gwHktJYGAdf1ZH7d",
+      "time": "2026-11-30 13:57:51 UTC",
+      "block_time": 1796047071,
+      "slot": 475787073,
+      "asset": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "symbol": "5Y8N\u2026cxp5",
+      "amount": 1.709005964,
+      "from": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX",
+      "to": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "4oYCnRiEcj8kEvsGetKtgspFQEVKjdsyDnUk5f2bvhWfUmEZf8FcZsqPYsfYRmwLLuAKQEJ9gwHktJYGAdf1ZH7d",
+      "time": "2026-11-30 13:57:51 UTC",
+      "block_time": 1796047071,
+      "slot": 475787073,
+      "asset": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "symbol": "5Y8N\u2026cxp5",
+      "amount": 1.709005964,
+      "from": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "to": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "4oYCnRiEcj8kEvsGetKtgspFQEVKjdsyDnUk5f2bvhWfUmEZf8FcZsqPYsfYRmwLLuAKQEJ9gwHktJYGAdf1ZH7d",
+      "time": "2026-11-30 13:57:51 UTC",
+      "block_time": 1796047071,
+      "slot": 475787073,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 2.0,
+      "from": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "to": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "4oYCnRiEcj8kEvsGetKtgspFQEVKjdsyDnUk5f2bvhWfUmEZf8FcZsqPYsfYRmwLLuAKQEJ9gwHktJYGAdf1ZH7d",
+      "time": "2026-11-30 13:57:51 UTC",
+      "block_time": 1796047071,
+      "slot": 475787073,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 2.0,
+      "from": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "to": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5Ar4A7YjqhZvNczvUEnDwoEyWTzu2rb5oSoUcBGznFzduQf5XX4UZ8EKRZf1qYKqniXG5pHy8QckQpR2yLvY7w46",
+      "time": "2026-11-30 14:32:42 UTC",
+      "block_time": 1796049162,
+      "slot": 475796844,
+      "asset": "Hj3avy8d4k1skU3aScok7VWxEQSw6Bchuu5C9oV6vNz5",
+      "symbol": "Hj3a\u2026vNz5",
+      "amount": 41.661469,
+      "from": "HDDUazSGtgrqYLwK8HWfRzHgc3SJhumKHvwGx3Hovnqf",
+      "to": "DKYiurDc3LizGuGANroduzc7ZDeBcET3WMeTWuoNAabJ",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "5Ar4A7YjqhZvNczvUEnDwoEyWTzu2rb5oSoUcBGznFzduQf5XX4UZ8EKRZf1qYKqniXG5pHy8QckQpR2yLvY7w46",
+      "time": "2026-11-30 14:32:42 UTC",
+      "block_time": 1796049162,
+      "slot": 475796844,
+      "asset": "Hj3avy8d4k1skU3aScok7VWxEQSw6Bchuu5C9oV6vNz5",
+      "symbol": "Hj3a\u2026vNz5",
+      "amount": 18.398999,
+      "from": "DKYiurDc3LizGuGANroduzc7ZDeBcET3WMeTWuoNAabJ",
+      "to": "HDDUazSGtgrqYLwK8HWfRzHgc3SJhumKHvwGx3Hovnqf",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "5Ar4A7YjqhZvNczvUEnDwoEyWTzu2rb5oSoUcBGznFzduQf5XX4UZ8EKRZf1qYKqniXG5pHy8QckQpR2yLvY7w46",
+      "time": "2026-11-30 14:32:42 UTC",
+      "block_time": 1796049162,
+      "slot": 475796844,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00151384,
+      "from": "DKYiurDc3LizGuGANroduzc7ZDeBcET3WMeTWuoNAabJ",
+      "to": "B6FKrG4REVq7PrBznVFYtYTWHxKrSzXBKVkvjfF7BZVj",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "5Ar4A7YjqhZvNczvUEnDwoEyWTzu2rb5oSoUcBGznFzduQf5XX4UZ8EKRZf1qYKqniXG5pHy8QckQpR2yLvY7w46",
+      "time": "2026-11-30 14:32:42 UTC",
+      "block_time": 1796049162,
+      "slot": 475796844,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 26.0,
+      "from": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "to": "DKYiurDc3LizGuGANroduzc7ZDeBcET3WMeTWuoNAabJ",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "3B6bG8dYRDjQ888jUrJhEJhRjfrZLt7d6jSCeGqSzdiTCjCqVWHkF1jGqjfTqTU8f8NTH6A3ze9zJV53xUe1g2R4",
+      "time": "2026-11-30 14:34:52 UTC",
+      "block_time": 1796049292,
+      "slot": 475797450,
+      "asset": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "symbol": "5Y8N\u2026cxp5",
+      "amount": 1.709005964,
+      "from": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "to": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "3B6bG8dYRDjQ888jUrJhEJhRjfrZLt7d6jSCeGqSzdiTCjCqVWHkF1jGqjfTqTU8f8NTH6A3ze9zJV53xUe1g2R4",
+      "time": "2026-11-30 14:34:52 UTC",
+      "block_time": 1796049292,
+      "slot": 475797450,
+      "asset": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "symbol": "5Y8N\u2026cxp5",
+      "amount": 1.709005964,
+      "from": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "to": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "3B6bG8dYRDjQ888jUrJhEJhRjfrZLt7d6jSCeGqSzdiTCjCqVWHkF1jGqjfTqTU8f8NTH6A3ze9zJV53xUe1g2R4",
+      "time": "2026-11-30 14:34:52 UTC",
+      "block_time": 1796049292,
+      "slot": 475797450,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1.999836,
+      "from": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX",
+      "to": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "3B6bG8dYRDjQ888jUrJhEJhRjfrZLt7d6jSCeGqSzdiTCjCqVWHkF1jGqjfTqTU8f8NTH6A3ze9zJV53xUe1g2R4",
+      "time": "2026-11-30 14:34:52 UTC",
+      "block_time": 1796049292,
+      "slot": 475797450,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1.999836,
+      "from": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "to": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "2u2kwdfj1sHTARFR3DLvpvUixGKKwu52K57LJozxJCYekj83NdHmFGukhYvJqhfc6wd3yjMuBXXX3hv9q1P5Q5be",
+      "time": "2026-11-30 14:41:43 UTC",
+      "block_time": 1796049703,
+      "slot": 475799372,
+      "asset": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+      "symbol": "J1to\u2026GCPn",
+      "amount": 14.329764646,
+      "from": "3PnKoxgtKiGJVyRWc2idTdFTVgdJ4vep5TX5vfHcGaGf",
+      "to": "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "2u2kwdfj1sHTARFR3DLvpvUixGKKwu52K57LJozxJCYekj83NdHmFGukhYvJqhfc6wd3yjMuBXXX3hv9q1P5Q5be",
+      "time": "2026-11-30 14:41:43 UTC",
+      "block_time": 1796049703,
+      "slot": 475799372,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00907288,
+      "from": "3PnKoxgtKiGJVyRWc2idTdFTVgdJ4vep5TX5vfHcGaGf",
+      "to": "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "2u2kwdfj1sHTARFR3DLvpvUixGKKwu52K57LJozxJCYekj83NdHmFGukhYvJqhfc6wd3yjMuBXXX3hv9q1P5Q5be",
+      "time": "2026-11-30 14:41:43 UTC",
+      "block_time": 1796049703,
+      "slot": 475799372,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 975.100608,
+      "from": "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+      "to": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "2fQjKq2oCAysBk2UJ1g2pCLWFsp5aRk1kLamGoiAb8G8kwS99RhmV1bdRjPuJSHU7yMwShwVZZzr2ciUBNaKzByE",
+      "time": "2026-11-30 14:42:44 UTC",
+      "block_time": 1796049764,
+      "slot": 475799655,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1024.899392,
+      "from": "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+      "to": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "DP6abXDnccB6jvfMYN8HbEiJCajiNTeGY7YSj9KWH5YkhHfZxYcbspmmkAx2sWwEdiJSC4xmf79KG4ZtZx36NFb",
+      "time": "2026-11-30 14:46:22 UTC",
+      "block_time": 1796049982,
+      "slot": 475800667,
+      "asset": "Hj3avy8d4k1skU3aScok7VWxEQSw6Bchuu5C9oV6vNz5",
+      "symbol": "Hj3a\u2026vNz5",
+      "amount": 3.689809,
+      "from": "4U3yiWQB8wsN4reneQ21xTETWp4s6kLs64UuUxDgESGq",
+      "to": "8h13R55U978DQxnxmqkSscRNbY4g9B8cqKTGd3nQFY5r",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "DP6abXDnccB6jvfMYN8HbEiJCajiNTeGY7YSj9KWH5YkhHfZxYcbspmmkAx2sWwEdiJSC4xmf79KG4ZtZx36NFb",
+      "time": "2026-11-30 14:46:22 UTC",
+      "block_time": 1796049982,
+      "slot": 475800667,
+      "asset": "Hj3avy8d4k1skU3aScok7VWxEQSw6Bchuu5C9oV6vNz5",
+      "symbol": "Hj3a\u2026vNz5",
+      "amount": 2.795099,
+      "from": "8h13R55U978DQxnxmqkSscRNbY4g9B8cqKTGd3nQFY5r",
+      "to": "4U3yiWQB8wsN4reneQ21xTETWp4s6kLs64UuUxDgESGq",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "DP6abXDnccB6jvfMYN8HbEiJCajiNTeGY7YSj9KWH5YkhHfZxYcbspmmkAx2sWwEdiJSC4xmf79KG4ZtZx36NFb",
+      "time": "2026-11-30 14:46:22 UTC",
+      "block_time": 1796049982,
+      "slot": 475800667,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00151384,
+      "from": "8h13R55U978DQxnxmqkSscRNbY4g9B8cqKTGd3nQFY5r",
+      "to": "AWFeYwpgS89dPVHajbxN5MgG5enKEcfz4s79fWoDXVwW",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "DP6abXDnccB6jvfMYN8HbEiJCajiNTeGY7YSj9KWH5YkhHfZxYcbspmmkAx2sWwEdiJSC4xmf79KG4ZtZx36NFb",
+      "time": "2026-11-30 14:46:22 UTC",
+      "block_time": 1796049982,
+      "slot": 475800667,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1.0,
+      "from": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "to": "8h13R55U978DQxnxmqkSscRNbY4g9B8cqKTGd3nQFY5r",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "3sMswsSuqWuaBkxwwnKWEgWQ52c1fuv32ychvyahCB9bAy6GfqUVgfrgo8Ai22SZXtDNRsdEbmdLVjx7qktAGJEk",
+      "time": "2026-11-30 15:09:27 UTC",
+      "block_time": 1796051367,
+      "slot": 475807101,
+      "asset": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "symbol": "5Y8N\u2026cxp5",
+      "amount": 4.272935649,
+      "from": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX",
+      "to": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "3sMswsSuqWuaBkxwwnKWEgWQ52c1fuv32ychvyahCB9bAy6GfqUVgfrgo8Ai22SZXtDNRsdEbmdLVjx7qktAGJEk",
+      "time": "2026-11-30 15:09:27 UTC",
+      "block_time": 1796051367,
+      "slot": 475807101,
+      "asset": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "symbol": "5Y8N\u2026cxp5",
+      "amount": 4.272935649,
+      "from": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "to": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "3sMswsSuqWuaBkxwwnKWEgWQ52c1fuv32ychvyahCB9bAy6GfqUVgfrgo8Ai22SZXtDNRsdEbmdLVjx7qktAGJEk",
+      "time": "2026-11-30 15:09:27 UTC",
+      "block_time": 1796051367,
+      "slot": 475807101,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 5.0,
+      "from": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "to": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "3sMswsSuqWuaBkxwwnKWEgWQ52c1fuv32ychvyahCB9bAy6GfqUVgfrgo8Ai22SZXtDNRsdEbmdLVjx7qktAGJEk",
+      "time": "2026-11-30 15:09:27 UTC",
+      "block_time": 1796051367,
+      "slot": 475807101,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 5.0,
+      "from": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "to": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "2ENvnSipyK6y6bmcPfrspAkp4A85RFNkeZrvu7qas51ZGfrzXK8fevfLBcmvwA4izCi5m2Uc5mJ1K4SPYFATXeNX",
+      "time": "2026-11-30 15:09:43 UTC",
+      "block_time": 1796051383,
+      "slot": 475807176,
+      "asset": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "symbol": "5Y8N\u2026cxp5",
+      "amount": 4.272935649,
+      "from": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "to": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "2ENvnSipyK6y6bmcPfrspAkp4A85RFNkeZrvu7qas51ZGfrzXK8fevfLBcmvwA4izCi5m2Uc5mJ1K4SPYFATXeNX",
+      "time": "2026-11-30 15:09:43 UTC",
+      "block_time": 1796051383,
+      "slot": 475807176,
+      "asset": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "symbol": "5Y8N\u2026cxp5",
+      "amount": 4.272935649,
+      "from": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "to": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "2ENvnSipyK6y6bmcPfrspAkp4A85RFNkeZrvu7qas51ZGfrzXK8fevfLBcmvwA4izCi5m2Uc5mJ1K4SPYFATXeNX",
+      "time": "2026-11-30 15:09:43 UTC",
+      "block_time": 1796051383,
+      "slot": 475807176,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 4.998954,
+      "from": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX",
+      "to": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "2ENvnSipyK6y6bmcPfrspAkp4A85RFNkeZrvu7qas51ZGfrzXK8fevfLBcmvwA4izCi5m2Uc5mJ1K4SPYFATXeNX",
+      "time": "2026-11-30 15:09:43 UTC",
+      "block_time": 1796051383,
+      "slot": 475807176,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 4.998954,
+      "from": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "to": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "XrSrBbMeWd8241mYzhETQvWn93NJNSWF3kgnr1nc3zUjk6D1cq3GcvMuLvqUdVZW2zsoWtM1UiwYwntnWDkG4iE",
+      "time": "2026-11-30 15:10:58 UTC",
+      "block_time": 1796051458,
+      "slot": 475807526,
+      "asset": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "symbol": "5Y8N\u2026cxp5",
+      "amount": 4.272973646,
+      "from": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX",
+      "to": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "XrSrBbMeWd8241mYzhETQvWn93NJNSWF3kgnr1nc3zUjk6D1cq3GcvMuLvqUdVZW2zsoWtM1UiwYwntnWDkG4iE",
+      "time": "2026-11-30 15:10:58 UTC",
+      "block_time": 1796051458,
+      "slot": 475807526,
+      "asset": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "symbol": "5Y8N\u2026cxp5",
+      "amount": 4.272973646,
+      "from": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "to": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "XrSrBbMeWd8241mYzhETQvWn93NJNSWF3kgnr1nc3zUjk6D1cq3GcvMuLvqUdVZW2zsoWtM1UiwYwntnWDkG4iE",
+      "time": "2026-11-30 15:10:58 UTC",
+      "block_time": 1796051458,
+      "slot": 475807526,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 5.0,
+      "from": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "to": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "XrSrBbMeWd8241mYzhETQvWn93NJNSWF3kgnr1nc3zUjk6D1cq3GcvMuLvqUdVZW2zsoWtM1UiwYwntnWDkG4iE",
+      "time": "2026-11-30 15:10:58 UTC",
+      "block_time": 1796051458,
+      "slot": 475807526,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 5.0,
+      "from": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "to": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "2aE45ANJCzrCTu8qkZGUxLbV8AU3nvqHkHsdeZfVxft2u7vS9PF5n7rEo7sJpni9Ubr8g1GoKM2xdekqRBxXaNUH",
+      "time": "2026-11-30 15:11:20 UTC",
+      "block_time": 1796051480,
+      "slot": 475807625,
+      "asset": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "symbol": "5Y8N\u2026cxp5",
+      "amount": 4.272973646,
+      "from": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "to": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "2aE45ANJCzrCTu8qkZGUxLbV8AU3nvqHkHsdeZfVxft2u7vS9PF5n7rEo7sJpni9Ubr8g1GoKM2xdekqRBxXaNUH",
+      "time": "2026-11-30 15:11:20 UTC",
+      "block_time": 1796051480,
+      "slot": 475807625,
+      "asset": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "symbol": "5Y8N\u2026cxp5",
+      "amount": 4.272973646,
+      "from": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "to": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "2aE45ANJCzrCTu8qkZGUxLbV8AU3nvqHkHsdeZfVxft2u7vS9PF5n7rEo7sJpni9Ubr8g1GoKM2xdekqRBxXaNUH",
+      "time": "2026-11-30 15:11:20 UTC",
+      "block_time": 1796051480,
+      "slot": 475807625,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 4.999004,
+      "from": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX",
+      "to": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "2aE45ANJCzrCTu8qkZGUxLbV8AU3nvqHkHsdeZfVxft2u7vS9PF5n7rEo7sJpni9Ubr8g1GoKM2xdekqRBxXaNUH",
+      "time": "2026-11-30 15:11:20 UTC",
+      "block_time": 1796051480,
+      "slot": 475807625,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 4.999004,
+      "from": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "to": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "439kMWZkAWoUfgg4ePPLnVbttz4MLRfS5XcdH6hYX8CSHXYzpSotRGV16z72EFGCjQ3xawcjf9XAD1VNp4zyBxBR",
+      "time": "2026-11-30 15:12:27 UTC",
+      "block_time": 1796051547,
+      "slot": 475807931,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 6.733015,
+      "from": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "to": "9DrvZvyWh1HuAoZxvYWMvkf2XCzryCpGgHqrMjyDWpmo",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5Prx71DbxmoQRokKbX7iocda19enHFc4BJTiE9yWyFwTNdvQZkvfTppzDEeJyo114dBPLp1Du3GmMGLyPaLkXBzt",
+      "time": "2026-11-30 15:28:02 UTC",
+      "block_time": 1796052482,
+      "slot": 475812294,
+      "asset": "BULKoNSGzxtCqzwTvg5hFJg8fx6dqZRScyXe5LYMfxrn",
+      "symbol": "BULK\u2026fxrn",
+      "amount": 87.951075653,
+      "from": "FPYAaHeM1PFKSj2u1F8q23tCpG9H3TLfVDbd8aJ739fS",
+      "to": "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "5Prx71DbxmoQRokKbX7iocda19enHFc4BJTiE9yWyFwTNdvQZkvfTppzDEeJyo114dBPLp1Du3GmMGLyPaLkXBzt",
+      "time": "2026-11-30 15:28:02 UTC",
+      "block_time": 1796052482,
+      "slot": 475812294,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00907288,
+      "from": "FPYAaHeM1PFKSj2u1F8q23tCpG9H3TLfVDbd8aJ739fS",
+      "to": "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "5Prx71DbxmoQRokKbX7iocda19enHFc4BJTiE9yWyFwTNdvQZkvfTppzDEeJyo114dBPLp1Du3GmMGLyPaLkXBzt",
+      "time": "2026-11-30 15:28:02 UTC",
+      "block_time": 1796052482,
+      "slot": 475812294,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 3038.436743,
+      "from": "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+      "to": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "3wXLbVFmynBQEnjBxcZwHgMN8AbUciw1LB3NynEdy954KdxjKEqzWPutw9iEQ6J4WXKQfsenXeat8ZdYgkGbGxdG",
+      "time": "2026-11-30 15:42:22 UTC",
+      "block_time": 1796053342,
+      "slot": 475816331,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 0.088029,
+      "from": "3TwB4SGmBYDRbaKGPRvYofVrxJmNvoVgvjKDpwHB4haE",
+      "to": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "59Q2rtQ39mRUMLRho6ecGvyxEp4aRoWQpvrWS1yhbxhDaTwYWkkhTyep9Df2TgTF9XKK79rJzsoksUo9ifwAVeUE",
+      "time": "2026-11-30 15:57:42 UTC",
+      "block_time": 1796054262,
+      "slot": 475820657,
+      "asset": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "symbol": "5Y8N\u2026cxp5",
+      "amount": 4.272568367,
+      "from": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX",
+      "to": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "59Q2rtQ39mRUMLRho6ecGvyxEp4aRoWQpvrWS1yhbxhDaTwYWkkhTyep9Df2TgTF9XKK79rJzsoksUo9ifwAVeUE",
+      "time": "2026-11-30 15:57:42 UTC",
+      "block_time": 1796054262,
+      "slot": 475820657,
+      "asset": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "symbol": "5Y8N\u2026cxp5",
+      "amount": 4.272568367,
+      "from": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "to": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "59Q2rtQ39mRUMLRho6ecGvyxEp4aRoWQpvrWS1yhbxhDaTwYWkkhTyep9Df2TgTF9XKK79rJzsoksUo9ifwAVeUE",
+      "time": "2026-11-30 15:57:42 UTC",
+      "block_time": 1796054262,
+      "slot": 475820657,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 5.0,
+      "from": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "to": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "59Q2rtQ39mRUMLRho6ecGvyxEp4aRoWQpvrWS1yhbxhDaTwYWkkhTyep9Df2TgTF9XKK79rJzsoksUo9ifwAVeUE",
+      "time": "2026-11-30 15:57:42 UTC",
+      "block_time": 1796054262,
+      "slot": 475820657,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 5.0,
+      "from": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "to": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "4GcAPHZBA98koURfYFz4DuAEhhiR1617yUW5cwxjvJqduox6irRBC7QnGmBKhQkb8r6yympZA6Yc7YSoSKfNmrvy",
+      "time": "2026-11-30 15:58:31 UTC",
+      "block_time": 1796054311,
+      "slot": 475820885,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 2.0,
+      "from": "9DrvZvyWh1HuAoZxvYWMvkf2XCzryCpGgHqrMjyDWpmo",
+      "to": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5XdVkjwDSGVdYYys2gEDugWZ3NC7U5xwvu1REmhg4XDzwJ4eC5aL2cfDYJbwZD7pKoLZNqiAVREDLqS8p7DStxi1",
+      "time": "2026-11-30 15:58:51 UTC",
+      "block_time": 1796054331,
+      "slot": 475820975,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 2.000001,
+      "from": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "to": "9DrvZvyWh1HuAoZxvYWMvkf2XCzryCpGgHqrMjyDWpmo",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "3xijXuvMFWPciNnuBjEQEiZugG3vtZzvwjbGsM9FNFGWJD3EizacsEAuGbHxsuQH2QQkaBCKEc1S2W7Mn36FkJ57",
+      "time": "2026-11-30 16:00:05 UTC",
+      "block_time": 1796054405,
+      "slot": 475821314,
+      "asset": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "symbol": "5Y8N\u2026cxp5",
+      "amount": 4.272568367,
+      "from": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "to": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "3xijXuvMFWPciNnuBjEQEiZugG3vtZzvwjbGsM9FNFGWJD3EizacsEAuGbHxsuQH2QQkaBCKEc1S2W7Mn36FkJ57",
+      "time": "2026-11-30 16:00:05 UTC",
+      "block_time": 1796054405,
+      "slot": 475821314,
+      "asset": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "symbol": "5Y8N\u2026cxp5",
+      "amount": 4.272568367,
+      "from": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "to": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "3xijXuvMFWPciNnuBjEQEiZugG3vtZzvwjbGsM9FNFGWJD3EizacsEAuGbHxsuQH2QQkaBCKEc1S2W7Mn36FkJ57",
+      "time": "2026-11-30 16:00:05 UTC",
+      "block_time": 1796054405,
+      "slot": 475821314,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 4.998996,
+      "from": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX",
+      "to": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "3xijXuvMFWPciNnuBjEQEiZugG3vtZzvwjbGsM9FNFGWJD3EizacsEAuGbHxsuQH2QQkaBCKEc1S2W7Mn36FkJ57",
+      "time": "2026-11-30 16:00:05 UTC",
+      "block_time": 1796054405,
+      "slot": 475821314,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 4.998996,
+      "from": "D5YqVMoSxnqeZAKAUUE1Dm3bmjtdxQ5DCF356ozqN9cM",
+      "to": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "3ZZkMGTgcmDDEAo1UhZh6f64pviZWRtj6pMQaD6SxRKykHEGtBGcrcNyYoTRNcsdqgpC63S4H3sBYiHJEHeLj7Sd",
+      "time": "2026-11-30 16:01:32 UTC",
+      "block_time": 1796054492,
+      "slot": 475821723,
+      "asset": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+      "symbol": "2b1k\u20264GXo",
+      "amount": 1806.297055,
+      "from": "9R9nmGDRdLLwWjc9raRjaRoZZNXiXQBEPGFRj6SfSkPQ",
+      "to": "ARu4n5mFdZogZAravu7CcizaojWnS6oqka37gdLT5SZn",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "3ZZkMGTgcmDDEAo1UhZh6f64pviZWRtj6pMQaD6SxRKykHEGtBGcrcNyYoTRNcsdqgpC63S4H3sBYiHJEHeLj7Sd",
+      "time": "2026-11-30 16:01:32 UTC",
+      "block_time": 1796054492,
+      "slot": 475821723,
+      "asset": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+      "symbol": "2b1k\u20264GXo",
+      "amount": 1806.297055,
+      "from": "ARu4n5mFdZogZAravu7CcizaojWnS6oqka37gdLT5SZn",
+      "to": "DXK4yMpigbTSqv33nJk1tJucXB4E3rDmTXn3yZmiFAXt",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "3ZZkMGTgcmDDEAo1UhZh6f64pviZWRtj6pMQaD6SxRKykHEGtBGcrcNyYoTRNcsdqgpC63S4H3sBYiHJEHeLj7Sd",
+      "time": "2026-11-30 16:01:32 UTC",
+      "block_time": 1796054492,
+      "slot": 475821723,
+      "asset": "3b8X44fLF9ooXaUm3hhSgjpmVs6rZZ3pPoGnGahc3Uu7",
+      "symbol": "3b8X\u20263Uu7",
+      "amount": 1683.317838,
+      "from": "ArPw6MXkHzYrHft1WHgNaeTpYLmd9N4m2RhdHQtn4U22",
+      "to": "5k9Ea9sZ3tm1WLMPQaomsZ6qW5gV7WQLdrBT2wqQiUF6",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "3ZZkMGTgcmDDEAo1UhZh6f64pviZWRtj6pMQaD6SxRKykHEGtBGcrcNyYoTRNcsdqgpC63S4H3sBYiHJEHeLj7Sd",
+      "time": "2026-11-30 16:01:32 UTC",
+      "block_time": 1796054492,
+      "slot": 475821723,
+      "asset": "3b8X44fLF9ooXaUm3hhSgjpmVs6rZZ3pPoGnGahc3Uu7",
+      "symbol": "3b8X\u20263Uu7",
+      "amount": 1683.317837,
+      "from": "5k9Ea9sZ3tm1WLMPQaomsZ6qW5gV7WQLdrBT2wqQiUF6",
+      "to": "ARu4n5mFdZogZAravu7CcizaojWnS6oqka37gdLT5SZn",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "3ZZkMGTgcmDDEAo1UhZh6f64pviZWRtj6pMQaD6SxRKykHEGtBGcrcNyYoTRNcsdqgpC63S4H3sBYiHJEHeLj7Sd",
+      "time": "2026-11-30 16:01:32 UTC",
+      "block_time": 1796054492,
+      "slot": 475821723,
+      "asset": "3b8X44fLF9ooXaUm3hhSgjpmVs6rZZ3pPoGnGahc3Uu7",
+      "symbol": "3b8X\u20263Uu7",
+      "amount": 1683.317837,
+      "from": "ARu4n5mFdZogZAravu7CcizaojWnS6oqka37gdLT5SZn",
+      "to": "9R9nmGDRdLLwWjc9raRjaRoZZNXiXQBEPGFRj6SfSkPQ",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "3ZZkMGTgcmDDEAo1UhZh6f64pviZWRtj6pMQaD6SxRKykHEGtBGcrcNyYoTRNcsdqgpC63S4H3sBYiHJEHeLj7Sd",
+      "time": "2026-11-30 16:01:32 UTC",
+      "block_time": 1796054492,
+      "slot": 475821723,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00203928,
+      "from": "5tw1rKht5tdVAoNyNJSJKE1FztpY8pL1EprwkuxDgJg5",
+      "to": "5k9Ea9sZ3tm1WLMPQaomsZ6qW5gV7WQLdrBT2wqQiUF6",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "3ZZkMGTgcmDDEAo1UhZh6f64pviZWRtj6pMQaD6SxRKykHEGtBGcrcNyYoTRNcsdqgpC63S4H3sBYiHJEHeLj7Sd",
+      "time": "2026-11-30 16:01:32 UTC",
+      "block_time": 1796054492,
+      "slot": 475821723,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1806.52327,
+      "from": "3iCcc5iXwqtnZeJ3x5aui6j4SCAGSXwz6fDYjr2nueVA",
+      "to": "ARu4n5mFdZogZAravu7CcizaojWnS6oqka37gdLT5SZn",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "3ZZkMGTgcmDDEAo1UhZh6f64pviZWRtj6pMQaD6SxRKykHEGtBGcrcNyYoTRNcsdqgpC63S4H3sBYiHJEHeLj7Sd",
+      "time": "2026-11-30 16:01:32 UTC",
+      "block_time": 1796054492,
+      "slot": 475821723,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1806.52327,
+      "from": "ARu4n5mFdZogZAravu7CcizaojWnS6oqka37gdLT5SZn",
+      "to": "5k9Ea9sZ3tm1WLMPQaomsZ6qW5gV7WQLdrBT2wqQiUF6",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "3ZZkMGTgcmDDEAo1UhZh6f64pviZWRtj6pMQaD6SxRKykHEGtBGcrcNyYoTRNcsdqgpC63S4H3sBYiHJEHeLj7Sd",
+      "time": "2026-11-30 16:01:32 UTC",
+      "block_time": 1796054492,
+      "slot": 475821723,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1064.642185,
+      "from": "5k9Ea9sZ3tm1WLMPQaomsZ6qW5gV7WQLdrBT2wqQiUF6",
+      "to": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "4He3zS7xGSQWDudmNRBDDGy8BhaFxfKLbZswfWW8drfBDhcB8uVNQ2Ku9FzNBdNUzXKab8pHD7yiFipz6vvXDnr1",
+      "time": "2026-11-30 16:01:35 UTC",
+      "block_time": 1796054495,
+      "slot": 475821736,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 2.0,
+      "from": "9DrvZvyWh1HuAoZxvYWMvkf2XCzryCpGgHqrMjyDWpmo",
+      "to": "AtkC9U4di1ZqA25d4KRzasJoGTB9HdiR8eoMt5xAWasB",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    }
+  ]
+}

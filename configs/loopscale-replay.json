@@ -1,0 +1,49 @@
+{
+  "_comment": "Replay watchlist for the 26 Apr 2025 Loopscale vault drain. Vault owners were observed in the public borrow transactions; the program ID is from official Loopscale docs (https://docs.loopscale.com/resources/addresses).",
+  "disclaimer": "Alerts only. This monitor never signs, freezes, transfers, or notifies an external service. It is an investigation aid and does not guarantee safety. Keep alerts separate from automated action.",
+  "reference_signature": "2Cti6x4wMw2CCvDwQYa4JvnHZAeQaSu6krAtMnBjx9mxHpr3LTmbRDwZs21fjRiwU2Z5dV4BTJbkjaD7E2mxrRrq",
+  "reference_note": "First USDC borrow/drain tx, 2025-04-26 15:28:05 UTC (Loopscale post-mortem timeline).",
+  "watch": [
+    {
+      "address": "3uxNepDbmkDNq6JhRja5Z8QwbTrfmkKP8AKZV5chYDGG",
+      "kind": "account",
+      "label": "Loopscale USDC Genesis Vault (owner observed in borrow txs)",
+      "subscribe": "logs"
+    },
+    {
+      "address": "2eicbpitfJXDwqCuFAmPgDP7t2oUotnAzbGzRKLMgSLe",
+      "kind": "account",
+      "label": "Loopscale SOL Genesis Vault (owner observed in borrow txs)",
+      "subscribe": "logs"
+    },
+    {
+      "address": "DD3AeAssFvjqTvRTrRAtpfjkBF8FpVKnFuwnMLN9haXD",
+      "kind": "account",
+      "label": "Loopscale SOL vault WSOL account (observed in borrow txs)",
+      "subscribe": "logs"
+    },
+    {
+      "address": "1oopBoJG58DgkUVKkEzKgyG9dvRmpgeEm1AVjoHkF78",
+      "kind": "program",
+      "label": "Loopscale Core Program",
+      "subscribe": "logs"
+    }
+  ],
+  "rules": {
+    "min_outflow_sol": 100,
+    "min_outflow_token": 100000,
+    "window_minutes": 15,
+    "window_pct_of_balance": 10,
+    "alert_unknown_recipient": true,
+    "alert_cex": true,
+    "alert_bridge": true,
+    "ignore_self": true,
+    "ignore_swap_intermediates": true,
+    "ignore_wraps": true
+  },
+  "known_recipients": [],
+  "trace_on_alert": true,
+  "trace_max_hops": 1,
+  "trace_only_first": true,
+  "alerts_log": "alerts/loopscale-apr-2025-replay.jsonl"
+}

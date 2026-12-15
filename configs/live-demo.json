@@ -1,0 +1,35 @@
+{
+  "_comment": "Short live demo watchlist: two busy, publicly labeled exchange accounts. A busy program (e.g. Wormhole) is omitted here to stay polite to the public RPC; program watches are demonstrated in the Loopscale replay. Thresholds are set so routine small transfers do not flood the log. Public WebSocket can be flaky; the monitor falls back to HTTP polling.",
+  "disclaimer": "Alerts only. This monitor never signs, freezes, transfers, or notifies an external service. It is an investigation aid and does not guarantee safety. Keep alerts separate from automated action.",
+  "watch": [
+    {
+      "address": "5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9",
+      "kind": "account",
+      "label": "Binance 1 (Dune Spellbook)",
+      "subscribe": "logs"
+    },
+    {
+      "address": "H8sMJSCQxfKiFTCfDR3DUMLPwcRbM61LGFJ8N4dK3WjS",
+      "kind": "account",
+      "label": "Coinbase 1 (Dune Spellbook)",
+      "subscribe": "logs"
+    }
+  ],
+  "rules": {
+    "min_outflow_sol": 50,
+    "min_outflow_token": 25000,
+    "window_minutes": 15,
+    "window_pct_of_balance": 10,
+    "alert_unknown_recipient": false,
+    "alert_cex": true,
+    "alert_bridge": true,
+    "ignore_self": true,
+    "ignore_swap_intermediates": true,
+    "ignore_wraps": true
+  },
+  "known_recipients": [],
+  "trace_on_alert": false,
+  "trace_max_hops": 1,
+  "trace_only_first": true,
+  "alerts_log": "alerts/live-demo.jsonl"
+}

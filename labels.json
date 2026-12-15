@@ -1,0 +1,867 @@
+{
+  "updated": "2026-11-30",
+  "disclaimer": "CEX labels come from Dune Spellbook (community-maintained) and may be incomplete or wrong. Bridge and swap program IDs come from official project docs. This is not a complete map of every exchange deposit address. Always verify a label before treating it as a freeze-request target.",
+  "addresses": [
+    {
+      "address": "5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9",
+      "label": "Binance 1",
+      "category": "cex",
+      "entity": "Binance",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+      "label": "Binance 2",
+      "category": "cex",
+      "entity": "Binance",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "Amf2mf2Ciap5wYAEKDtGoQHfHPWaKbyFYhutMK46hTRF",
+      "label": "Binance 3",
+      "category": "cex",
+      "entity": "Binance",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "2ojv9BAiHUrvsm9gxDe7fJSzbNZSJcxZvf8dqmWGHG8S",
+      "label": "Binance 4",
+      "category": "cex",
+      "entity": "Binance",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
+      "label": "Binance 5",
+      "category": "cex",
+      "entity": "Binance",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "G9RCBaYb8aBRxoe8QBC2ucGrVqjuZFysRhY8d56cnNT1",
+      "label": "Binance 8",
+      "category": "cex",
+      "entity": "Binance",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "HXsKP7wrBWaQ8T2Vtjry3Nj3oUgwYcqq9vrHDM12G664",
+      "label": "Binance 9",
+      "category": "cex",
+      "entity": "Binance",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "Edbef6Xi35u6iYEmeGAFmThCZrgj6MxzYAgAmZFYPmFF",
+      "label": "Binance 17",
+      "category": "cex",
+      "entity": "Binance",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+      "label": "Binance 18",
+      "category": "cex",
+      "entity": "Binance",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "3yFwqXBfZY4jBVUafQ1YEXw189y2dN3V5KQq9uzBDy1E",
+      "label": "Binance 19",
+      "category": "cex",
+      "entity": "Binance",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "6QJzieMYfp7yr3EdrePaQoG3Ghxs2wM98xSLRu8Xh56U",
+      "label": "Binance 20",
+      "category": "cex",
+      "entity": "Binance",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "GBrURzmtWujJRTA3Bkvo7ZgWuZYLMMwPCwre7BejJXnK",
+      "label": "Binance 21",
+      "category": "cex",
+      "entity": "Binance",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "6oCa9Tz8VXVp63WiFyruE5PD6yXz3pCsv6oGzUGvg9TP",
+      "label": "Binance 22",
+      "category": "cex",
+      "entity": "Binance",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "GK35nWN6ZHSGZrRTf8kTQd8RkFCighChPEb41XwSFVAC",
+      "label": "Binance 23",
+      "category": "cex",
+      "entity": "Binance",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "EPauhjQjjTBCpeBtszS3xGRASLpEJFM1cspSiFRXZa9Z",
+      "label": "Binance 24",
+      "category": "cex",
+      "entity": "Binance",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "28nYGHJyUVcVdxZtzKByBXEj127XnrUkrE3VaGuWj1ZU",
+      "label": "Ceffu 1 (Binance custody)",
+      "category": "cex",
+      "entity": "Ceffu",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "5SDrsMNTYdhmApjfqYHDvjoW92f2S42vcc7zNDVcQ9Ej",
+      "label": "Ceffu 2 (Binance custody)",
+      "category": "cex",
+      "entity": "Ceffu",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "BZ3kabSsMzbuJUguYxtmkRtzw7ACqw1DUMH8PcbvXiUr",
+      "label": "Ceffu 3 (Binance custody)",
+      "category": "cex",
+      "entity": "Ceffu",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "H8sMJSCQxfKiFTCfDR3DUMLPwcRbM61LGFJ8N4dK3WjS",
+      "label": "Coinbase 1",
+      "category": "cex",
+      "entity": "Coinbase",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "2AQdpHJ2JpcEgPiATUXjQxA8QmafFegfQwSLWSprPicm",
+      "label": "Coinbase 2",
+      "category": "cex",
+      "entity": "Coinbase",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "GJRs4FwHtemZ5ZE9x3FNvJ8TMwitKTh21yxdRPqn7npE",
+      "label": "Coinbase 3",
+      "category": "cex",
+      "entity": "Coinbase",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "FWznbcNXWQuHTawe9RxvQ2LdCENssh12dsznf4RiouN5",
+      "label": "Kraken 1",
+      "category": "cex",
+      "entity": "Kraken",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "krakeNd6ednDPEXxHAmoBs1qKVM8kLg79PvWF2mhXV1",
+      "label": "Kraken 2",
+      "category": "cex",
+      "entity": "Kraken",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "6FEVkH17P9y8Q9aCkDdPcMDjvj7SVxrTETaYEm8f51Jy",
+      "label": "Crypto.com 1",
+      "category": "cex",
+      "entity": "Crypto.com",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "AobVSwdW9BbpMdJvTqeCN4hPAmh4rHm7vwLnQ5ATSyrS",
+      "label": "Crypto.com 2",
+      "category": "cex",
+      "entity": "Crypto.com",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "ASTyfSima4LLAdDgoFGkgqoKowG1LZFDr9fAQrg7iaJZ",
+      "label": "MEXC 1",
+      "category": "cex",
+      "entity": "MEXC",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "57vSaRTqN9iXaemgh4AoDsZ63mcaoshfMK8NP3Z5QNbs",
+      "label": "KuCoin 1",
+      "category": "cex",
+      "entity": "KuCoin",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "BmFdpraQhkiDQE6SnfG5omcA1VwzqfXrwtNYBwWTymy6",
+      "label": "KuCoin 2",
+      "category": "cex",
+      "entity": "KuCoin",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "HVh6wHNBAsG3pq1Bj5oCzRjoWKVogEDHwUHkRz3ekFgt",
+      "label": "KuCoin 3",
+      "category": "cex",
+      "entity": "KuCoin",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "EkUy8BB574iEVAQE9dywEiMhp9f2mFBuFu6TBKAkQxFY",
+      "label": "KuCoin 5",
+      "category": "cex",
+      "entity": "KuCoin",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "42brAgAVNzMBP7aaktPvAmBSPEkehnFQejiZc53EpJFd",
+      "label": "Bybit 1",
+      "category": "cex",
+      "entity": "Bybit",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "AC5RDfQFmDS1deWZos921JfqscXdByf8BKHs5ACWjtW2",
+      "label": "Bybit 2",
+      "category": "cex",
+      "entity": "Bybit",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "A77HErqtfN1hLLpvZ9pCtu66FEtM8BveoaKbbMoZ4RiR",
+      "label": "Bitget 1",
+      "category": "cex",
+      "entity": "Bitget",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "CLNEVwuSAiGsvPtE74yLhda4beNfd8qfZXVKkUcAJZDL",
+      "label": "Gate.io 1",
+      "category": "cex",
+      "entity": "Gate.io",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "u6PJ8DtQuPFnfmwHbGFULQ4u4EgjDiyYKjVEsynXq2w",
+      "label": "Gate.io 6",
+      "category": "cex",
+      "entity": "Gate.io",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "HiRpdAZifEsZGdzQ5Xo5wcnaH3D2Jj9SoNsUzcYNK78J",
+      "label": "Gate.io 7",
+      "category": "cex",
+      "entity": "Gate.io",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "5bJcc9eb2XE7mqcET2xDuAdMGuXWybb4YPmAHLjKLhQG",
+      "label": "HTX 1",
+      "category": "cex",
+      "entity": "HTX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "88xTWZMeKfiTgbfEmPLdsUCQcZinwUfk25EBQZ21XMAZ",
+      "label": "HTX 2",
+      "category": "cex",
+      "entity": "HTX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "8NBEbxLknGv5aRYefFrW2qFXoDZyi9fSHJNiJRvEcMBE",
+      "label": "HTX 3",
+      "category": "cex",
+      "entity": "HTX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "BY4StcU9Y2BpgH8quZzorg31EGE4L1rjomN8FNsCBEcx",
+      "label": "HTX 4",
+      "category": "cex",
+      "entity": "HTX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "FxteHmLwG9nk1eL4pjNve3Eub2goGkkz6g6TbvdmW46a",
+      "label": "Bitfinex 9",
+      "category": "cex",
+      "entity": "Bitfinex",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "J4rzLDLhLWFpjSgCMCcxTU84bQ8AH5vhgjwq7SjYVk8Q",
+      "label": "Bitfinex 10",
+      "category": "cex",
+      "entity": "Bitfinex",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "FyJBKcfcEBzGN74uNxZ95GxnCxeuJJujQCELpPv14ZfN",
+      "label": "Bitfinex 11",
+      "category": "cex",
+      "entity": "Bitfinex",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "GnCRxKqUEPouYMvTb5nJMGrDB3VkTXZnDTaDuVZdnWA3",
+      "label": "Bitfinex 12",
+      "category": "cex",
+      "entity": "Bitfinex",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "E1EfU3iKUS16mB2vdgj6mi3ssV32dm2Pxh7W74XxKuYu",
+      "label": "Bitstamp 1",
+      "category": "cex",
+      "entity": "Bitstamp",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "ETZY5TjMKdV2KdHVmUNTN56pWhMc8TyjrXtQ7YexDCmG",
+      "label": "Bitstamp 2",
+      "category": "cex",
+      "entity": "Bitstamp",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "HBxZShcE86UMmF93KUM8eWJKqeEXi5cqWCLYLMMhqMYm",
+      "label": "Bitstamp 3",
+      "category": "cex",
+      "entity": "Bitstamp",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "i57ExrKB2i4mSgjSuq2xz617mQXmu33WG2WEYypmdvX",
+      "label": "Bitstamp 5",
+      "category": "cex",
+      "entity": "Bitstamp",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "6Attw9NcFspCAreufvQ3mW8aqXEk6MDceeoC8obw45cJ",
+      "label": "OKX 3",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "6NnzUC7mrM7ZgKdcMq1jPAdqh9TMgdsaVR1DNq6kce3A",
+      "label": "OKX 4",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "7CtzEcGeYpMfR1aEi1Gbt8GRHDPH9uDB6GNTsBABqSmo",
+      "label": "OKX 5",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "7fGw3UURsxk1szQ4buxQyEkiF4P6z7vx7sN1MHEguTJg",
+      "label": "OKX 6",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "7o9ukGhWvc71yYcjinKnrxMn2kFMyQD1iCG3romrzg7r",
+      "label": "OKX 7",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "8dUc88Nss8uhqzzFvUQhepkwZaVrfzpoCfKjCXGkdzAG",
+      "label": "OKX 8",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "945SJTwsBSqwEEgtKMnhcLDnJowP6YpJUTEykMVK5k6q",
+      "label": "OKX 9",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "9un5wqE3q4oCjyrDkwsdD48KteCJitQX5978Vh7KKxHo",
+      "label": "OKX 10",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "APJmXrtC9TUAg5gcjbcsVUiVzeDv85xLZRLad1GiQTNE",
+      "label": "OKX 11",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "BEaiMhcc4Kao7B4hoq6r9m8neUpfimUMwhzugKxtkZw6",
+      "label": "OKX 12",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "BWZqi67kXsvf5crjd19Fb3gmf3DCipGE8eWWJT2YHDXQ",
+      "label": "OKX 14",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "BhJrLQEyFyrcf1746pHATzAZQpC1uk3SJf2AHHK7LW3K",
+      "label": "OKX 15",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "CE8joA143dBjsCFTeBxBs3kNGNU87WH6Q7GMMfxPzSr2",
+      "label": "OKX 16",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "CGZAHxBannZzYK3rzVdG1e3uNjMxrmaXDhLEZxQBbueq",
+      "label": "OKX 17",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "CeGyfZdtbjzC5FeVXCBdYE1v397yxxqYgmMcUwtouJUu",
+      "label": "OKX 18",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "EBVigEhxvkWUwreG98kTh5FbZEjnXTXC5ANZtLz4YpHQ",
+      "label": "OKX 19",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "FJS2rTjAQmFFRmVqtnkceGvLJrMwUPgCUfLjciuMYkSC",
+      "label": "OKX 20",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "FefAbVt2EgXMGxeJb6sB1k5pQJhiGPxw4mB1zeUohZLk",
+      "label": "OKX 21",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "GcFZHQVJ2icPGLrA9qPLq88b7eqBXSUcdL1utUtUfcSD",
+      "label": "OKX 22",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "HnLezgQkNVWMp2AV6mcHM1Ljst32kfsoVnYUkvXuQpjg",
+      "label": "OKX 23",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "44DwSkZbY2PVo9wfFP21D7HG7xf5rw8QaF6xSLGSfm7P",
+      "label": "OKX 30",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "5URmUviWsAtcciFXqgM7f1jmhvBULdQDT47dqDkrJUi",
+      "label": "OKX 31",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "5kiqH41rz2wPoNH5FuDJ3x8dB3EEe3XGoSWy2485tAp9",
+      "label": "OKX 32",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "5VCwKtCXgCJ6kit5FybXjvriW3xELsFDhYrPSqtJNmcD",
+      "label": "OKX 33",
+      "category": "cex",
+      "entity": "OKX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "6b4aypBhH337qSzzkbeoHWzTLt4DjG2aG8GkrrTQJfQA",
+      "label": "FTX 1 (historical)",
+      "category": "cex",
+      "entity": "FTX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "6wEMcwrcF5AP9jpHWQcPxHXciWA2g217Qq81CTWjbgBw",
+      "label": "FTX 2 (historical)",
+      "category": "cex",
+      "entity": "FTX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "9uyDy9VDBw4K7xoSkhmCAm8NAFCwu4pkF6JeHUCtVKcX",
+      "label": "FTX 3 (historical)",
+      "category": "cex",
+      "entity": "FTX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "6ZRCB7AAqGre6c72PRz3MHLC73VMYvJ8bi9KHf1HFpNk",
+      "label": "FTX 4 (historical)",
+      "category": "cex",
+      "entity": "FTX",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "JBpj7yp4Afvb71TmanVwJZXGeX4kqbGFvjCFCRo3EbTM",
+      "label": "FTX US 1 (historical)",
+      "category": "cex",
+      "entity": "FTX US",
+      "source": "https://github.com/duneanalytics/spellbook/blob/main/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/solana/cex_solana_addresses.sql",
+      "note": "Community-maintained Dune Spellbook labels. Incomplete vs every CEX deposit address; verify before any freeze request."
+    },
+    {
+      "address": "worm2ZoG2kUd4vFXhvjh93UUH596ayRfgQ2MgjNMTth",
+      "label": "Wormhole Core",
+      "category": "bridge",
+      "entity": "Wormhole",
+      "source": "https://wormhole.com/docs/reference/contract-addresses/"
+    },
+    {
+      "address": "wormDTUJ6AWPNvk59vGQbDvGJmqbDTdgWgAqcLBCgUb",
+      "label": "Wormhole Token Bridge (WTT)",
+      "category": "bridge",
+      "entity": "Wormhole",
+      "source": "https://wormhole.com/docs/reference/contract-addresses/"
+    },
+    {
+      "address": "DEbrdGj3HsRsAzx6uH4MKyREKxVAfBydijLUF3ygsFfh",
+      "label": "deBridge",
+      "category": "bridge",
+      "entity": "deBridge",
+      "source": "https://docs.debridge.com/dmp-details/dmp/deployed-contracts"
+    },
+    {
+      "address": "DeSetTwWhjZq6Pz9Kfdo1KoS5NqtsM6G8ERbX4SSCSft",
+      "label": "deBridge Settings",
+      "category": "bridge",
+      "entity": "deBridge",
+      "source": "https://docs.debridge.com/dmp-details/dmp/deployed-contracts"
+    },
+    {
+      "address": "Cctp2Kcn6f7Q3iCofzdJosrm5SCoKm1GBM5fTPomm73Z",
+      "label": "Allbridge Core CCTP interface",
+      "category": "bridge",
+      "entity": "Allbridge",
+      "source": "https://docs-core.allbridge.io/product/allbridge-core-contracts"
+    },
+    {
+      "address": "45BazLaS2aKiN5CKcxp4iSbvFJN8fE5aBSX3vhabVsNA",
+      "label": "Allbridge Core LI.FI Intents",
+      "category": "bridge",
+      "entity": "Allbridge",
+      "source": "https://docs-core.allbridge.io/product/allbridge-core-contracts"
+    },
+    {
+      "address": "mayan34VedncxdK2XobtvWFDXQASUTBXhUVzt2kKgny",
+      "label": "Mayan Swift v2",
+      "category": "bridge",
+      "entity": "Mayan",
+      "source": "https://docs.mayan.finance/resources/chains-contracts"
+    },
+    {
+      "address": "BLZRi6frs4X4DNLw56V4EXai1b6QVESN1BhHBTYM9VcY",
+      "label": "Mayan Swift",
+      "category": "bridge",
+      "entity": "Mayan",
+      "source": "https://docs.mayan.finance/resources/chains-contracts"
+    },
+    {
+      "address": "dkpZqrxHFrhziEMQ931GLtfy11nFkCsfMftH9u6QwBU",
+      "label": "Mayan MCTP",
+      "category": "bridge",
+      "entity": "Mayan",
+      "source": "https://docs.mayan.finance/resources/chains-contracts"
+    },
+    {
+      "address": "Gx9rivpS3YR8pBFwMuP6omYqVxunpLvLkNn7ubNyuZZ5",
+      "label": "Mayan Fast MCTP",
+      "category": "bridge",
+      "entity": "Mayan",
+      "source": "https://docs.mayan.finance/resources/chains-contracts"
+    },
+    {
+      "address": "FC4eXxkyrMPTjiYUpp4EAnkmwMbQyZ6NDCh1kfLn6vsf",
+      "label": "Mayan",
+      "category": "bridge",
+      "entity": "Mayan",
+      "source": "https://docs.mayan.finance/resources/chains-contracts"
+    },
+    {
+      "address": "8QJmxZcEzwuYmCPy6XqgN2sHcYCcFq6AEfBMJZZuLo5a",
+      "label": "Mayan Auction",
+      "category": "bridge",
+      "entity": "Mayan",
+      "source": "https://docs.mayan.finance/resources/chains-contracts"
+    },
+    {
+      "address": "GFRP4yXUjvcQemf2zRJN8w9sPNaDk5PyBUQdPHD1AzLp",
+      "label": "Mayan Deposit addresses",
+      "category": "bridge",
+      "entity": "Mayan",
+      "source": "https://docs.mayan.finance/resources/chains-contracts"
+    },
+    {
+      "address": "DwMLtdtJqJQkHzNcrdTBuWHJByJfgpKBnvFvzyKdy3cU",
+      "label": "Mayan Payload writer",
+      "category": "bridge",
+      "entity": "Mayan",
+      "source": "https://docs.mayan.finance/resources/chains-contracts"
+    },
+    {
+      "address": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+      "label": "Jupiter Aggregator v6",
+      "category": "swap",
+      "entity": "Jupiter",
+      "source": "https://github.com/pinax-network/substreams-solana-idls/blob/main/README.md"
+    },
+    {
+      "address": "JUP4Fb2cqiRUcaTHdrPC8h2gNsA2ETXiPDD33WcGuJB",
+      "label": "Jupiter Aggregator v4",
+      "category": "swap",
+      "entity": "Jupiter",
+      "source": "https://github.com/pinax-network/substreams-solana-idls/blob/main/README.md"
+    },
+    {
+      "address": "jupoNjAxXgZ4rjzxzPMP4oxduvQsQtZzyknqvzYNrNu",
+      "label": "Jupiter Limit Order",
+      "category": "swap",
+      "entity": "Jupiter",
+      "source": "https://github.com/pinax-network/substreams-solana-idls/blob/main/README.md"
+    },
+    {
+      "address": "DCA265Vj8a9CEuX1eb1LWRnDT7uK6q1xMipnNyatn23M",
+      "label": "Jupiter DCA",
+      "category": "swap",
+      "entity": "Jupiter",
+      "source": "https://github.com/pinax-network/substreams-solana-idls/blob/main/README.md"
+    },
+    {
+      "address": "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8",
+      "label": "Raydium AMM v4",
+      "category": "swap",
+      "entity": "Raydium",
+      "source": "https://docs.raydium.io/reference/program-addresses"
+    },
+    {
+      "address": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+      "label": "Raydium CPMM",
+      "category": "swap",
+      "entity": "Raydium",
+      "source": "https://docs.raydium.io/reference/program-addresses"
+    },
+    {
+      "address": "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK",
+      "label": "Raydium CLMM",
+      "category": "swap",
+      "entity": "Raydium",
+      "source": "https://docs.raydium.io/reference/program-addresses"
+    },
+    {
+      "address": "5quBtoiQqxF9Jv6KYKctB59NT3gtJD2Y65kdnB1Uev3h",
+      "label": "Raydium Stable AMM",
+      "category": "swap",
+      "entity": "Raydium",
+      "source": "https://docs.raydium.io/reference/program-addresses"
+    },
+    {
+      "address": "routeUGWgWzqBWFcrCfv8tritsqukccJPu3q5GPP3xS",
+      "label": "Raydium AMM Routing",
+      "category": "swap",
+      "entity": "Raydium",
+      "source": "https://docs.raydium.io/reference/program-addresses"
+    },
+    {
+      "address": "1oopBoJG58DgkUVKkEzKgyG9dvRmpgeEm1AVjoHkF78",
+      "label": "Loopscale Core Program",
+      "category": "protocol",
+      "entity": "Loopscale",
+      "source": "https://docs.loopscale.com/resources/addresses"
+    },
+    {
+      "address": "beamVVkNmKeXcuZ6zLpC9eM5YgVyAn4Z9xdPrz3gCW2",
+      "label": "Loopscale BEAM Oracle",
+      "category": "protocol",
+      "entity": "Loopscale",
+      "source": "https://docs.loopscale.com/resources/addresses"
+    },
+    {
+      "address": "11111111111111111111111111111111",
+      "label": "System Program",
+      "category": "system",
+      "entity": "Solana",
+      "source": "https://docs.solana.com/developing/runtime-facilities/programs"
+    },
+    {
+      "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "label": "SPL Token Program",
+      "category": "system",
+      "entity": "Solana",
+      "source": "https://spl.solana.com/token"
+    },
+    {
+      "address": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "label": "Token-2022 Program",
+      "category": "system",
+      "entity": "Solana",
+      "source": "https://spl.solana.com/token-2022"
+    },
+    {
+      "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+      "label": "Associated Token Account Program",
+      "category": "system",
+      "entity": "Solana",
+      "source": "https://spl.solana.com/associated-token-account"
+    },
+    {
+      "address": "ComputeBudget111111111111111111111111111111",
+      "label": "Compute Budget",
+      "category": "system",
+      "entity": "Solana",
+      "source": "https://docs.solana.com/developing/runtime-facilities/programs"
+    },
+    {
+      "address": "11111111111111111111111111111112",
+      "label": "Native Loader / unused",
+      "category": "system",
+      "entity": "Solana",
+      "source": "https://docs.solana.com/developing/runtime-facilities/programs"
+    },
+    {
+      "address": "stnD32KEQkgA7LTVNprUPBWXt86fstt1sdUiwUUJH4j",
+      "label": "Loopscale recovery address",
+      "category": "protocol",
+      "entity": "Loopscale",
+      "source": "https://blog.loopscale.com/posts/postmortem",
+      "note": "Official Apr 26 2025 post-mortem cites stnD\u2026JH4j as the Loopscale address that received returned SOL. Full address resolved from public RPC history of the cited return transaction 66Yq\u2026axei."
+    }
+  ],
+  "mints": [
+    {
+      "address": "So11111111111111111111111111111111111111112",
+      "symbol": "WSOL",
+      "decimals": 9,
+      "source": "https://spl.solana.com/token"
+    },
+    {
+      "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "decimals": 6,
+      "source": "https://developers.circle.com/stablecoins/usdc-on-solana"
+    },
+    {
+      "address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+      "symbol": "USDT",
+      "decimals": 6,
+      "source": "https://tether.to/en/supported-protocols/"
+    }
+  ]
+}

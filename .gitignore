@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+cache/
+.env
+*.log
+reports/my-case*
+alerts/alerts.jsonl
+alerts/live-demo.jsonl

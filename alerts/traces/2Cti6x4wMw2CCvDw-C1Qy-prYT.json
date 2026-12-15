@@ -1,0 +1,2211 @@
+{
+  "generated": "2026-11-30 11:28:11 ET",
+  "disclaimer": "Investigation aid only. Does not guarantee safety or authorize any action.",
+  "title": "Auto-trace from alert 2Cti6x4w\u2026E2mxrRrq",
+  "seed": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+  "seed_kind": "address",
+  "params": {
+    "max_hops": 1,
+    "fanout": 8,
+    "max_sigs": 80,
+    "min_sol": 0.05,
+    "min_token": 10.0,
+    "rpc": "https://api.mainnet-beta.solana.com",
+    "since": null,
+    "until": null
+  },
+  "sources": [],
+  "notes": [
+    "Started automatically by monitor.py after an alert. Alert only; no action taken."
+  ],
+  "stats": {
+    "transfers": 120,
+    "expanded": [
+      "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT"
+    ],
+    "skipped_sinks": [],
+    "not_expanded": [
+      "4QsqugQcrCuSVzU9WjeLDoR6HaaSZtMEZr5JCyxwHgCV",
+      "Hck4jsXYLLsaYgWpjrq5mqQQ6tReFGGrqjL95zbSUvAv",
+      "BEeTF3oQv3mhHFrRezhqP8LnEUme3YtEdT3Cz4w6bvJh"
+    ],
+    "sig_counts": {
+      "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT": 70
+    },
+    "rpc_calls": 11,
+    "cache_hits": 65,
+    "missing_txs": [],
+    "warnings": [],
+    "window": {
+      "from": "2025-04-26 13:35:12 UTC",
+      "to": "2025-05-21 18:48:46 UTC"
+    }
+  },
+  "inflows_to_seed": {
+    "5Xbc\u2026nhR7": 9.796917454,
+    "upki\u2026mAjV": 0.061408045,
+    "SOL": 1212.258985201,
+    "USDC": 5726725.0,
+    "WSOL": 1211.4,
+    "CPuX\u2026DcXS": 1.0
+  },
+  "outflows_from_seed": {
+    "SOL": 39474.834574158,
+    "5Xbc\u2026nhR7": 0.004,
+    "upki\u2026mAjV": 0.001
+  },
+  "endpoints": {
+    "cex": [],
+    "bridges": [],
+    "wallets": [
+      {
+        "address": "4QsqugQcrCuSVzU9WjeLDoR6HaaSZtMEZr5JCyxwHgCV",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "SOL",
+        "asset": "SOL",
+        "amount": 39474.5,
+        "signatures": [
+          "4uG4fVWmxXuZXNxw2BLWfTFVFbU4aYoqJ6PTntcD2dvRG9wL8csJraZ1MXYK8HjLWp5Wc6k3bwSfgcK861KTigN7"
+        ],
+        "first_time": 1745681850,
+        "hop": 0
+      },
+      {
+        "address": "Hck4jsXYLLsaYgWpjrq5mqQQ6tReFGGrqjL95zbSUvAv",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "SOL",
+        "asset": "SOL",
+        "amount": 0.1353372,
+        "signatures": [
+          "38Kh3ZRgemejDQAwUTDAvLCXSmhUczDTemaQJzpibtdZvxJvDWLQzXvJ41v1zWEaWhPsy4JR8f7ar3tvL6UNWdVe"
+        ],
+        "first_time": 1745678674,
+        "hop": 0
+      },
+      {
+        "address": "BEeTF3oQv3mhHFrRezhqP8LnEUme3YtEdT3Cz4w6bvJh",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "SOL",
+        "asset": "SOL",
+        "amount": 0.12598296,
+        "signatures": [
+          "3XtXgE3QKnAf5mxsYMF5FEJuvw3n96aB9DXoYVafDKdAJhKU7rJUDi8Y6LyMmDBq6b9moNDsx8GG18LgP1yCRXs8"
+        ],
+        "first_time": 1745680649,
+        "hop": 0
+      },
+      {
+        "address": "J6VKBDRwYDHe7iv4ixn6SuLLY7iCcvTJzMyFNvwQLDh7",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "SOL",
+        "asset": "SOL",
+        "amount": 0.01243056,
+        "signatures": [
+          "2SkCkmX2Q8R7W7RDzgfc6ZFCmYgehmENw72sgTQLfNLHGupNdPDeNkW6S7qCNgYtintFcxhkBCsyf81XA9NSF2RJ"
+        ],
+        "first_time": 1745681426,
+        "hop": 0
+      },
+      {
+        "address": "AHUpG5MrW6LuFDDem91qX5VUh7E4ZL25nC8ikXqrdyhy",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "SOL",
+        "asset": "SOL",
+        "amount": 0.01243056,
+        "signatures": [
+          "XxksDRzx1KFVJpUzVCFDjRCXJcUzwbdTRYPmHQzZwmzYS6DptV8qAJxU2CGAXhxyPvWLPitFCAuPA6ASBG5beub"
+        ],
+        "first_time": 1745681414,
+        "hop": 0
+      },
+      {
+        "address": "A5V1GjDPB6obABkN4ioKrnVjisKKFmYynWApeXt7tVKa",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "SOL",
+        "asset": "SOL",
+        "amount": 0.01243056,
+        "signatures": [
+          "55dmSjy4Whjfqbfp8LwRduzTwz1fDeLu6aj8STqDXeiezZneNJwr2XiX3Qy7yWb2G2DL3d991ACD6sejNkQ7eH5Q"
+        ],
+        "first_time": 1745681389,
+        "hop": 0
+      },
+      {
+        "address": "B94AWcJa3v7dBFhnFkFu4Uhk2B3HRo6d31V3G8QbhuVi",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "SOL",
+        "asset": "SOL",
+        "amount": 0.01195032,
+        "signatures": [
+          "3iGsB3iX9ocuVPUbbvgTfPmk9vRZS42R7dQQTgUmaLFEbW2sf7Dv4rCHgiJe1Sfy3xBqkGddhNsheHYiqjnk22VH"
+        ],
+        "first_time": 1745677260,
+        "hop": 0
+      },
+      {
+        "address": "8RxGDD1ZZBxm1ULFifGc3zxvcaUeaPjjB5zoM4eszyDt",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "SOL",
+        "asset": "SOL",
+        "amount": 0.01039128,
+        "signatures": [
+          "2Cti6x4wMw2CCvDwQYa4JvnHZAeQaSu6krAtMnBjx9mxHpr3LTmbRDwZs21fjRiwU2Z5dV4BTJbkjaD7E2mxrRrq"
+        ],
+        "first_time": 1745681285,
+        "hop": 0
+      },
+      {
+        "address": "3H1besbZN5LRr5bVgMtDWWjGjZdTZw7m7Bzf3wfd1kKg",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "SOL",
+        "asset": "SOL",
+        "amount": 0.00203928,
+        "signatures": [
+          "2SkCkmX2Q8R7W7RDzgfc6ZFCmYgehmENw72sgTQLfNLHGupNdPDeNkW6S7qCNgYtintFcxhkBCsyf81XA9NSF2RJ"
+        ],
+        "first_time": 1745681426,
+        "hop": 0
+      },
+      {
+        "address": "7Ak615yiVnu9L565PhvvZx3c9bkWaohE4sQ6gQXQ8TTr",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "SOL",
+        "asset": "SOL",
+        "amount": 0.00203928,
+        "signatures": [
+          "XxksDRzx1KFVJpUzVCFDjRCXJcUzwbdTRYPmHQzZwmzYS6DptV8qAJxU2CGAXhxyPvWLPitFCAuPA6ASBG5beub"
+        ],
+        "first_time": 1745681414,
+        "hop": 0
+      },
+      {
+        "address": "6oECoZvfiw6NT3X1hyitvmCMYL5z8e3FAS2MunnaAeyC",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "SOL",
+        "asset": "SOL",
+        "amount": 0.00203928,
+        "signatures": [
+          "2Cti6x4wMw2CCvDwQYa4JvnHZAeQaSu6krAtMnBjx9mxHpr3LTmbRDwZs21fjRiwU2Z5dV4BTJbkjaD7E2mxrRrq"
+        ],
+        "first_time": 1745681285,
+        "hop": 0
+      },
+      {
+        "address": "7jhZH79LBHSLzdHU2s8M6JqysNburdBdqAgiEB4xhEsW",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "SOL",
+        "asset": "SOL",
+        "amount": 0.00203928,
+        "signatures": [
+          "2Cti6x4wMw2CCvDwQYa4JvnHZAeQaSu6krAtMnBjx9mxHpr3LTmbRDwZs21fjRiwU2Z5dV4BTJbkjaD7E2mxrRrq"
+        ],
+        "first_time": 1745681285,
+        "hop": 0
+      },
+      {
+        "address": "FytFGYCdLdsis9LYWzK6Cq4A6Qv8KYiSd3KBczowJC7R",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "SOL",
+        "asset": "SOL",
+        "amount": 0.0020392799999999992,
+        "signatures": [
+          "55dmSjy4Whjfqbfp8LwRduzTwz1fDeLu6aj8STqDXeiezZneNJwr2XiX3Qy7yWb2G2DL3d991ACD6sejNkQ7eH5Q"
+        ],
+        "first_time": 1745681389,
+        "hop": 0
+      },
+      {
+        "address": "8ihAMgWEtAnojWawGVcBVpxVRSfxBFuVqDw5wQE9oMyk",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "SOL",
+        "asset": "SOL",
+        "amount": 0.00114144,
+        "signatures": [
+          "c5fvaAJHsepMMSKvSWvf5qCSAqxZJMKzxr9ECL3h6gLLbYjewyR4yK8SBxFZVEBiP37FeumRfZBDYkXz1WZyH2n"
+        ],
+        "first_time": 1745678690,
+        "hop": 0
+      },
+      {
+        "address": "3davr4DVLfqTy9FcpkdAFJerrUbmVoshCmg2zjUM25tk",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "SOL",
+        "asset": "SOL",
+        "amount": 0.00114144,
+        "signatures": [
+          "66DSx95Pz96xSi3KseufrvBstBtpvfjrNU2mmLBR1mZ6uoejckrphLENB64o66i4MWrBZjxaP3axBm4bjCwkP6aw"
+        ],
+        "first_time": 1745677273,
+        "hop": 0
+      },
+      {
+        "address": "BdADVdaAdDbFo85EP2ynEanQQMDDJgPyTZmAKtaHKRbK",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "SOL",
+        "asset": "SOL",
+        "amount": 0.001141438,
+        "signatures": [
+          "5LrggCUycXpiQYQvL9hpHq5oFikwVtJBTF1QRysuM2NbormWThUFfKMMn7DDMqigYaSyouymokgzmYEQaxpT7Xxc"
+        ],
+        "first_time": 1745680665,
+        "hop": 0
+      },
+      {
+        "address": "BUwYjqeqKWLsS1Gtct4bTvpE6N32rDRcroimCSZ1HPkQ",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "upki\u2026mAjV",
+        "asset": "upkimiQcDJKbD2k2atEzAYzZAmANGdAf33qAAvmmAjV",
+        "amount": 0.001,
+        "signatures": [
+          "3LcknBmavGUAMJvNMAc5xwsLqFaKs3vfguWsoTNYzpBv76B4ChiagitSHogpdMwWZpuKDV3a62uT4wXn2SvLZvGP"
+        ],
+        "first_time": 1745681544,
+        "hop": 0
+      },
+      {
+        "address": "J6VKBDRwYDHe7iv4ixn6SuLLY7iCcvTJzMyFNvwQLDh7",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "5Xbc\u2026nhR7",
+        "asset": "5Xbc27QAWa5v2SQKqM4rteoPyyEJ43FwEj1yH6iEnhR7",
+        "amount": 0.001,
+        "signatures": [
+          "2SkCkmX2Q8R7W7RDzgfc6ZFCmYgehmENw72sgTQLfNLHGupNdPDeNkW6S7qCNgYtintFcxhkBCsyf81XA9NSF2RJ"
+        ],
+        "first_time": 1745681426,
+        "hop": 0
+      },
+      {
+        "address": "AHUpG5MrW6LuFDDem91qX5VUh7E4ZL25nC8ikXqrdyhy",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "5Xbc\u2026nhR7",
+        "asset": "5Xbc27QAWa5v2SQKqM4rteoPyyEJ43FwEj1yH6iEnhR7",
+        "amount": 0.001,
+        "signatures": [
+          "XxksDRzx1KFVJpUzVCFDjRCXJcUzwbdTRYPmHQzZwmzYS6DptV8qAJxU2CGAXhxyPvWLPitFCAuPA6ASBG5beub"
+        ],
+        "first_time": 1745681414,
+        "hop": 0
+      },
+      {
+        "address": "A5V1GjDPB6obABkN4ioKrnVjisKKFmYynWApeXt7tVKa",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "5Xbc\u2026nhR7",
+        "asset": "5Xbc27QAWa5v2SQKqM4rteoPyyEJ43FwEj1yH6iEnhR7",
+        "amount": 0.001,
+        "signatures": [
+          "55dmSjy4Whjfqbfp8LwRduzTwz1fDeLu6aj8STqDXeiezZneNJwr2XiX3Qy7yWb2G2DL3d991ACD6sejNkQ7eH5Q"
+        ],
+        "first_time": 1745681389,
+        "hop": 0
+      },
+      {
+        "address": "8RxGDD1ZZBxm1ULFifGc3zxvcaUeaPjjB5zoM4eszyDt",
+        "label": null,
+        "entity": null,
+        "category": "unknown",
+        "source": null,
+        "symbol": "5Xbc\u2026nhR7",
+        "asset": "5Xbc27QAWa5v2SQKqM4rteoPyyEJ43FwEj1yH6iEnhR7",
+        "amount": 0.001,
+        "signatures": [
+          "2Cti6x4wMw2CCvDwQYa4JvnHZAeQaSu6krAtMnBjx9mxHpr3LTmbRDwZs21fjRiwU2Z5dV4BTJbkjaD7E2mxrRrq"
+        ],
+        "first_time": 1745681285,
+        "hop": 0
+      }
+    ]
+  },
+  "transfers": [
+    {
+      "signature": "3616VmbzwcVtNruSJSV9Rs6nmD4Aa2uSJCKpcY5GQNC7qptT8T2MpLPr5veqtC4aJmFmbMoXmeoCfMuoj3PHFi4e",
+      "time": "2025-04-26 13:35:12 UTC",
+      "block_time": 1745674512,
+      "slot": 336033967,
+      "asset": "5Xbc27QAWa5v2SQKqM4rteoPyyEJ43FwEj1yH6iEnhR7",
+      "symbol": "5Xbc\u2026nhR7",
+      "amount": 9.796917454,
+      "from": "84dzVMA58eStQZSMLBn4pmhmeTZ13ub8HfF1BYxXdA4V",
+      "to": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "3616VmbzwcVtNruSJSV9Rs6nmD4Aa2uSJCKpcY5GQNC7qptT8T2MpLPr5veqtC4aJmFmbMoXmeoCfMuoj3PHFi4e",
+      "time": "2025-04-26 13:35:12 UTC",
+      "block_time": 1745674512,
+      "slot": 336033967,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00203928,
+      "from": "84dzVMA58eStQZSMLBn4pmhmeTZ13ub8HfF1BYxXdA4V",
+      "to": "CvsBUKvAgFWuimAacLmzhyyLuxLHzcFczSzBjCCpWdz3",
+      "hop": 0,
+      "tags": [
+        "inferred-balance"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "2y5nHnhVtfKbTv3f9u6rgX8aWpxRj5JtDy6YyvfCPcPXt5L8M4kHCbCAszTYZR1AZNeTEPtRzMvmd2BKdEPJXgSd",
+      "time": "2025-04-26 13:36:07 UTC",
+      "block_time": 1745674567,
+      "slot": 336034109,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00203928,
+      "from": "84dzVMA58eStQZSMLBn4pmhmeTZ13ub8HfF1BYxXdA4V",
+      "to": "3H2NCYVzvtB2waUhKVpTY1KUvv8GrEdZeXgFre4YgbGz",
+      "hop": 0,
+      "tags": [
+        "inferred-balance"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "2y5nHnhVtfKbTv3f9u6rgX8aWpxRj5JtDy6YyvfCPcPXt5L8M4kHCbCAszTYZR1AZNeTEPtRzMvmd2BKdEPJXgSd",
+      "time": "2025-04-26 13:36:07 UTC",
+      "block_time": 1745674567,
+      "slot": 336034109,
+      "asset": "upkimiQcDJKbD2k2atEzAYzZAmANGdAf33qAAvmmAjV",
+      "symbol": "upki\u2026mAjV",
+      "amount": 0.061408045,
+      "from": "84dzVMA58eStQZSMLBn4pmhmeTZ13ub8HfF1BYxXdA4V",
+      "to": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "hAyB2qfW8usaGe7po9ZxssWndqYzZEyzpQEP2XzNBFzKKoR44dofQJwmicA5xHcH46F39uG5XimdJWdTuhQPkh5",
+      "time": "2025-04-26 13:39:29 UTC",
+      "block_time": 1745674769,
+      "slot": 336034620,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.011,
+      "from": "84dzVMA58eStQZSMLBn4pmhmeTZ13ub8HfF1BYxXdA4V",
+      "to": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "7UZNXH1BnZyUAVb9hEwmDFqcNKhFcxfUdEP8JM72XETPcMKURaCNFbFjBU8q7PawxCLG8qSnUTqEGN1DVtCy65M",
+      "time": "2025-04-26 14:15:49 UTC",
+      "block_time": 1745676949,
+      "slot": 336040132,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.22816742,
+      "from": "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t",
+      "to": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "3iGsB3iX9ocuVPUbbvgTfPmk9vRZS42R7dQQTgUmaLFEbW2sf7Dv4rCHgiJe1Sfy3xBqkGddhNsheHYiqjnk22VH",
+      "time": "2025-04-26 14:21:00 UTC",
+      "block_time": 1745677260,
+      "slot": 336040916,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.01195032,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "B94AWcJa3v7dBFhnFkFu4Uhk2B3HRo6d31V3G8QbhuVi",
+      "hop": 0,
+      "tags": [
+        "inferred-balance"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "66DSx95Pz96xSi3KseufrvBstBtpvfjrNU2mmLBR1mZ6uoejckrphLENB64o66i4MWrBZjxaP3axBm4bjCwkP6aw",
+      "time": "2025-04-26 14:21:13 UTC",
+      "block_time": 1745677273,
+      "slot": 336040948,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00114144,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "3davr4DVLfqTy9FcpkdAFJerrUbmVoshCmg2zjUM25tk",
+      "hop": 0,
+      "tags": [
+        "inferred-balance"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "66DSx95Pz96xSi3KseufrvBstBtpvfjrNU2mmLBR1mZ6uoejckrphLENB64o66i4MWrBZjxaP3axBm4bjCwkP6aw",
+      "time": "2025-04-26 14:21:13 UTC",
+      "block_time": 1745677273,
+      "slot": 336040948,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.01195032,
+      "from": "B94AWcJa3v7dBFhnFkFu4Uhk2B3HRo6d31V3G8QbhuVi",
+      "to": "3rydMnYjAhFfdBqMTyjnE8LUts2m7ppGPABvw7sP3qRt",
+      "hop": 0,
+      "tags": [
+        "inferred-balance"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "5rjnUA1iSX65KtLchwk3caH19tKaRdPRczTx9GgSunhv3bnNfPuTx9rFYQzb2rwG1P4oJyfXCjTe5A6EswqHNgk5",
+      "time": "2025-04-26 14:21:22 UTC",
+      "block_time": 1745677282,
+      "slot": 336040972,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-07,
+      "from": "Hddi6gcFVbpBSTfwbkT1QGf1neY4m7gwtoG7prZvjRHm",
+      "to": "HdfLbugTSN8z4ynonAZ9ptYadZ1WJDpE86wbK6rFTzcQ",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5rjnUA1iSX65KtLchwk3caH19tKaRdPRczTx9GgSunhv3bnNfPuTx9rFYQzb2rwG1P4oJyfXCjTe5A6EswqHNgk5",
+      "time": "2025-04-26 14:21:22 UTC",
+      "block_time": 1745677282,
+      "slot": 336040972,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-07,
+      "from": "Hddi6gcFVbpBSTfwbkT1QGf1neY4m7gwtoG7prZvjRHm",
+      "to": "8DhtZVSJgKM2LdcUQrEhLaNtWrw5oM4XHFh8kQwzf2dm",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5rjnUA1iSX65KtLchwk3caH19tKaRdPRczTx9GgSunhv3bnNfPuTx9rFYQzb2rwG1P4oJyfXCjTe5A6EswqHNgk5",
+      "time": "2025-04-26 14:21:22 UTC",
+      "block_time": 1745677282,
+      "slot": 336040972,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-07,
+      "from": "Hddi6gcFVbpBSTfwbkT1QGf1neY4m7gwtoG7prZvjRHm",
+      "to": "5FPUWYwdqGqrGY5P6YCnEkCs5jkfUTX6E13n1mZrLqu2",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5rjnUA1iSX65KtLchwk3caH19tKaRdPRczTx9GgSunhv3bnNfPuTx9rFYQzb2rwG1P4oJyfXCjTe5A6EswqHNgk5",
+      "time": "2025-04-26 14:21:22 UTC",
+      "block_time": 1745677282,
+      "slot": 336040972,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-07,
+      "from": "Hddi6gcFVbpBSTfwbkT1QGf1neY4m7gwtoG7prZvjRHm",
+      "to": "AP2k5t1HJVXFnj4dQo2LkGLLuAU8SzccyGWM8gRgPrA5",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5rjnUA1iSX65KtLchwk3caH19tKaRdPRczTx9GgSunhv3bnNfPuTx9rFYQzb2rwG1P4oJyfXCjTe5A6EswqHNgk5",
+      "time": "2025-04-26 14:21:22 UTC",
+      "block_time": 1745677282,
+      "slot": 336040972,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-07,
+      "from": "Hddi6gcFVbpBSTfwbkT1QGf1neY4m7gwtoG7prZvjRHm",
+      "to": "Hpcp9pGvTymvrMfiXahZgqmHNW3577owdscmYFHcc51",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5rjnUA1iSX65KtLchwk3caH19tKaRdPRczTx9GgSunhv3bnNfPuTx9rFYQzb2rwG1P4oJyfXCjTe5A6EswqHNgk5",
+      "time": "2025-04-26 14:21:22 UTC",
+      "block_time": 1745677282,
+      "slot": 336040972,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-07,
+      "from": "Hddi6gcFVbpBSTfwbkT1QGf1neY4m7gwtoG7prZvjRHm",
+      "to": "DSD3L2rvwg5gVZV9fAj7UTDyb6spFew5RXAPFcQvi7s5",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5rjnUA1iSX65KtLchwk3caH19tKaRdPRczTx9GgSunhv3bnNfPuTx9rFYQzb2rwG1P4oJyfXCjTe5A6EswqHNgk5",
+      "time": "2025-04-26 14:21:22 UTC",
+      "block_time": 1745677282,
+      "slot": 336040972,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-07,
+      "from": "Hddi6gcFVbpBSTfwbkT1QGf1neY4m7gwtoG7prZvjRHm",
+      "to": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5rjnUA1iSX65KtLchwk3caH19tKaRdPRczTx9GgSunhv3bnNfPuTx9rFYQzb2rwG1P4oJyfXCjTe5A6EswqHNgk5",
+      "time": "2025-04-26 14:21:22 UTC",
+      "block_time": 1745677282,
+      "slot": 336040972,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-07,
+      "from": "Hddi6gcFVbpBSTfwbkT1QGf1neY4m7gwtoG7prZvjRHm",
+      "to": "4kiGDWA7LvUVtpmrHrvecvZqJBFiZVBuWcpK2vgE8nsy",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5rjnUA1iSX65KtLchwk3caH19tKaRdPRczTx9GgSunhv3bnNfPuTx9rFYQzb2rwG1P4oJyfXCjTe5A6EswqHNgk5",
+      "time": "2025-04-26 14:21:22 UTC",
+      "block_time": 1745677282,
+      "slot": 336040972,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-07,
+      "from": "Hddi6gcFVbpBSTfwbkT1QGf1neY4m7gwtoG7prZvjRHm",
+      "to": "4Bc2tJEMU2EvAb7AuXzrwU4DnQjK6DoXfTxLCjx4qrWF",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5rjnUA1iSX65KtLchwk3caH19tKaRdPRczTx9GgSunhv3bnNfPuTx9rFYQzb2rwG1P4oJyfXCjTe5A6EswqHNgk5",
+      "time": "2025-04-26 14:21:22 UTC",
+      "block_time": 1745677282,
+      "slot": 336040972,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-07,
+      "from": "Hddi6gcFVbpBSTfwbkT1QGf1neY4m7gwtoG7prZvjRHm",
+      "to": "FEdnRA9JqWfhcuAcneCWzpmRfsiH7zgSA5NfPY5smH6P",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5rjnUA1iSX65KtLchwk3caH19tKaRdPRczTx9GgSunhv3bnNfPuTx9rFYQzb2rwG1P4oJyfXCjTe5A6EswqHNgk5",
+      "time": "2025-04-26 14:21:22 UTC",
+      "block_time": 1745677282,
+      "slot": 336040972,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-07,
+      "from": "Hddi6gcFVbpBSTfwbkT1QGf1neY4m7gwtoG7prZvjRHm",
+      "to": "4WJU5nAC3f1mfaFvSAgoPHjds6UEE2PCdDch7HDdfLh5",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5rjnUA1iSX65KtLchwk3caH19tKaRdPRczTx9GgSunhv3bnNfPuTx9rFYQzb2rwG1P4oJyfXCjTe5A6EswqHNgk5",
+      "time": "2025-04-26 14:21:22 UTC",
+      "block_time": 1745677282,
+      "slot": 336040972,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-07,
+      "from": "Hddi6gcFVbpBSTfwbkT1QGf1neY4m7gwtoG7prZvjRHm",
+      "to": "YfL91Qp3sFNiZggTqhHnyGa9w7DeeR5rBgK2JHnQQxk",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5rjnUA1iSX65KtLchwk3caH19tKaRdPRczTx9GgSunhv3bnNfPuTx9rFYQzb2rwG1P4oJyfXCjTe5A6EswqHNgk5",
+      "time": "2025-04-26 14:21:22 UTC",
+      "block_time": 1745677282,
+      "slot": 336040972,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-07,
+      "from": "Hddi6gcFVbpBSTfwbkT1QGf1neY4m7gwtoG7prZvjRHm",
+      "to": "13RhYiekmpaKGAvTPASAqaKyPDJcAU1xgsZJ5JgSjXT9",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5rjnUA1iSX65KtLchwk3caH19tKaRdPRczTx9GgSunhv3bnNfPuTx9rFYQzb2rwG1P4oJyfXCjTe5A6EswqHNgk5",
+      "time": "2025-04-26 14:21:22 UTC",
+      "block_time": 1745677282,
+      "slot": 336040972,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-07,
+      "from": "Hddi6gcFVbpBSTfwbkT1QGf1neY4m7gwtoG7prZvjRHm",
+      "to": "GAwwXXLG2sirsbHuvqhJaefFvyQEf8SgA5WKLPj9PAZC",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5rjnUA1iSX65KtLchwk3caH19tKaRdPRczTx9GgSunhv3bnNfPuTx9rFYQzb2rwG1P4oJyfXCjTe5A6EswqHNgk5",
+      "time": "2025-04-26 14:21:22 UTC",
+      "block_time": 1745677282,
+      "slot": 336040972,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-07,
+      "from": "Hddi6gcFVbpBSTfwbkT1QGf1neY4m7gwtoG7prZvjRHm",
+      "to": "4DfNuJ1fD8XBYufJEyBKMYtEyWwRZAeKh1xGUVpjdi4A",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5rjnUA1iSX65KtLchwk3caH19tKaRdPRczTx9GgSunhv3bnNfPuTx9rFYQzb2rwG1P4oJyfXCjTe5A6EswqHNgk5",
+      "time": "2025-04-26 14:21:22 UTC",
+      "block_time": 1745677282,
+      "slot": 336040972,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-07,
+      "from": "Hddi6gcFVbpBSTfwbkT1QGf1neY4m7gwtoG7prZvjRHm",
+      "to": "FBrqq2GpnZ4FrZpc4LYfrh1vy7MSQdX8femKsCN8WsMv",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5rjnUA1iSX65KtLchwk3caH19tKaRdPRczTx9GgSunhv3bnNfPuTx9rFYQzb2rwG1P4oJyfXCjTe5A6EswqHNgk5",
+      "time": "2025-04-26 14:21:22 UTC",
+      "block_time": 1745677282,
+      "slot": 336040972,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-07,
+      "from": "Hddi6gcFVbpBSTfwbkT1QGf1neY4m7gwtoG7prZvjRHm",
+      "to": "4vsFF2sRjEkwtnVSLPPUNP6HiMcGYdkmPxVYqaitBRap",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5rjnUA1iSX65KtLchwk3caH19tKaRdPRczTx9GgSunhv3bnNfPuTx9rFYQzb2rwG1P4oJyfXCjTe5A6EswqHNgk5",
+      "time": "2025-04-26 14:21:22 UTC",
+      "block_time": 1745677282,
+      "slot": 336040972,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-07,
+      "from": "Hddi6gcFVbpBSTfwbkT1QGf1neY4m7gwtoG7prZvjRHm",
+      "to": "8VcsZe64ixED9pWYgZdDJKkxWkDyTDwzqmJD5cwmPxwx",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "5rjnUA1iSX65KtLchwk3caH19tKaRdPRczTx9GgSunhv3bnNfPuTx9rFYQzb2rwG1P4oJyfXCjTe5A6EswqHNgk5",
+      "time": "2025-04-26 14:21:22 UTC",
+      "block_time": 1745677282,
+      "slot": 336040972,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-07,
+      "from": "Hddi6gcFVbpBSTfwbkT1QGf1neY4m7gwtoG7prZvjRHm",
+      "to": "GmQ8fu1BxJ2XVzcRCpJ9v9eu6XTBwWp5B9dR43CaRLVo",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "2bzbkkLavFa4GF2GVvm1aGZnmjJfN4ThefXrAniP6AVLXeSQAqDmbEoJ4WSFd4P1wh1J6KbbvrTVrwp3XDxsABpK",
+      "time": "2025-04-26 14:33:59 UTC",
+      "block_time": 1745678039,
+      "slot": 336042883,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.01195032,
+      "from": "3rydMnYjAhFfdBqMTyjnE8LUts2m7ppGPABvw7sP3qRt",
+      "to": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "hop": 0,
+      "tags": [
+        "inferred-balance"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "38Kh3ZRgemejDQAwUTDAvLCXSmhUczDTemaQJzpibtdZvxJvDWLQzXvJ41v1zWEaWhPsy4JR8f7ar3tvL6UNWdVe",
+      "time": "2025-04-26 14:44:34 UTC",
+      "block_time": 1745678674,
+      "slot": 336044472,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.1353372,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "Hck4jsXYLLsaYgWpjrq5mqQQ6tReFGGrqjL95zbSUvAv",
+      "hop": 0,
+      "tags": [
+        "inferred-balance"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "c5fvaAJHsepMMSKvSWvf5qCSAqxZJMKzxr9ECL3h6gLLbYjewyR4yK8SBxFZVEBiP37FeumRfZBDYkXz1WZyH2n",
+      "time": "2025-04-26 14:44:50 UTC",
+      "block_time": 1745678690,
+      "slot": 336044512,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00114144,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "8ihAMgWEtAnojWawGVcBVpxVRSfxBFuVqDw5wQE9oMyk",
+      "hop": 0,
+      "tags": [
+        "inferred-balance"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "c5fvaAJHsepMMSKvSWvf5qCSAqxZJMKzxr9ECL3h6gLLbYjewyR4yK8SBxFZVEBiP37FeumRfZBDYkXz1WZyH2n",
+      "time": "2025-04-26 14:44:50 UTC",
+      "block_time": 1745678690,
+      "slot": 336044512,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.1353372,
+      "from": "Hck4jsXYLLsaYgWpjrq5mqQQ6tReFGGrqjL95zbSUvAv",
+      "to": "25NmC8qHYU2U34SqudgYco5yZPERh3rCnGheMPkeTaCj",
+      "hop": 0,
+      "tags": [
+        "inferred-balance"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "5WRVYSyuE7WhMpgXVNuc7tKYbMbQBxYwyFN1CCKiHYvFuAFsJ5SuN6jSzMaaBQQmpT1W6JrNqNStx6bGWDe7tBCg",
+      "time": "2025-04-26 15:16:51 UTC",
+      "block_time": 1745680611,
+      "slot": 336049324,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.1353372,
+      "from": "25NmC8qHYU2U34SqudgYco5yZPERh3rCnGheMPkeTaCj",
+      "to": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "hop": 0,
+      "tags": [
+        "inferred-balance"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "3XtXgE3QKnAf5mxsYMF5FEJuvw3n96aB9DXoYVafDKdAJhKU7rJUDi8Y6LyMmDBq6b9moNDsx8GG18LgP1yCRXs8",
+      "time": "2025-04-26 15:17:29 UTC",
+      "block_time": 1745680649,
+      "slot": 336049424,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.12598296,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "BEeTF3oQv3mhHFrRezhqP8LnEUme3YtEdT3Cz4w6bvJh",
+      "hop": 0,
+      "tags": [
+        "inferred-balance"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "5LrggCUycXpiQYQvL9hpHq5oFikwVtJBTF1QRysuM2NbormWThUFfKMMn7DDMqigYaSyouymokgzmYEQaxpT7Xxc",
+      "time": "2025-04-26 15:17:45 UTC",
+      "block_time": 1745680665,
+      "slot": 336049460,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.001141438,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "BdADVdaAdDbFo85EP2ynEanQQMDDJgPyTZmAKtaHKRbK",
+      "hop": 0,
+      "tags": [
+        "inferred-balance"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "5LrggCUycXpiQYQvL9hpHq5oFikwVtJBTF1QRysuM2NbormWThUFfKMMn7DDMqigYaSyouymokgzmYEQaxpT7Xxc",
+      "time": "2025-04-26 15:17:45 UTC",
+      "block_time": 1745680665,
+      "slot": 336049460,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.12598296,
+      "from": "BEeTF3oQv3mhHFrRezhqP8LnEUme3YtEdT3Cz4w6bvJh",
+      "to": "5qyDEr6VkfrZ6PjpyjfPyMBLfEjXpfRZuAkfPM8jBH9d",
+      "hop": 0,
+      "tags": [
+        "inferred-balance"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "2Cti6x4wMw2CCvDwQYa4JvnHZAeQaSu6krAtMnBjx9mxHpr3LTmbRDwZs21fjRiwU2Z5dV4BTJbkjaD7E2mxrRrq",
+      "time": "2025-04-26 15:28:05 UTC",
+      "block_time": 1745681285,
+      "slot": 336051028,
+      "asset": "5Xbc27QAWa5v2SQKqM4rteoPyyEJ43FwEj1yH6iEnhR7",
+      "symbol": "5Xbc\u2026nhR7",
+      "amount": 0.001,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "8RxGDD1ZZBxm1ULFifGc3zxvcaUeaPjjB5zoM4eszyDt",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "2Cti6x4wMw2CCvDwQYa4JvnHZAeQaSu6krAtMnBjx9mxHpr3LTmbRDwZs21fjRiwU2Z5dV4BTJbkjaD7E2mxrRrq",
+      "time": "2025-04-26 15:28:05 UTC",
+      "block_time": 1745681285,
+      "slot": 336051028,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00203928,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "6oECoZvfiw6NT3X1hyitvmCMYL5z8e3FAS2MunnaAeyC",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "2Cti6x4wMw2CCvDwQYa4JvnHZAeQaSu6krAtMnBjx9mxHpr3LTmbRDwZs21fjRiwU2Z5dV4BTJbkjaD7E2mxrRrq",
+      "time": "2025-04-26 15:28:05 UTC",
+      "block_time": 1745681285,
+      "slot": 336051028,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00203928,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "7jhZH79LBHSLzdHU2s8M6JqysNburdBdqAgiEB4xhEsW",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "2Cti6x4wMw2CCvDwQYa4JvnHZAeQaSu6krAtMnBjx9mxHpr3LTmbRDwZs21fjRiwU2Z5dV4BTJbkjaD7E2mxrRrq",
+      "time": "2025-04-26 15:28:05 UTC",
+      "block_time": 1745681285,
+      "slot": 336051028,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.01039128,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "8RxGDD1ZZBxm1ULFifGc3zxvcaUeaPjjB5zoM4eszyDt",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "2Cti6x4wMw2CCvDwQYa4JvnHZAeQaSu6krAtMnBjx9mxHpr3LTmbRDwZs21fjRiwU2Z5dV4BTJbkjaD7E2mxrRrq",
+      "time": "2025-04-26 15:28:05 UTC",
+      "block_time": 1745681285,
+      "slot": 336051028,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1500000.0,
+      "from": "3uxNepDbmkDNq6JhRja5Z8QwbTrfmkKP8AKZV5chYDGG",
+      "to": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "2Cti6x4wMw2CCvDwQYa4JvnHZAeQaSu6krAtMnBjx9mxHpr3LTmbRDwZs21fjRiwU2Z5dV4BTJbkjaD7E2mxrRrq",
+      "time": "2025-04-26 15:28:05 UTC",
+      "block_time": 1745681285,
+      "slot": 336051028,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1500000.0,
+      "from": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "to": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "55dmSjy4Whjfqbfp8LwRduzTwz1fDeLu6aj8STqDXeiezZneNJwr2XiX3Qy7yWb2G2DL3d991ACD6sejNkQ7eH5Q",
+      "time": "2025-04-26 15:29:49 UTC",
+      "block_time": 1745681389,
+      "slot": 336051293,
+      "asset": "5Xbc27QAWa5v2SQKqM4rteoPyyEJ43FwEj1yH6iEnhR7",
+      "symbol": "5Xbc\u2026nhR7",
+      "amount": 0.001,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "A5V1GjDPB6obABkN4ioKrnVjisKKFmYynWApeXt7tVKa",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "55dmSjy4Whjfqbfp8LwRduzTwz1fDeLu6aj8STqDXeiezZneNJwr2XiX3Qy7yWb2G2DL3d991ACD6sejNkQ7eH5Q",
+      "time": "2025-04-26 15:29:49 UTC",
+      "block_time": 1745681389,
+      "slot": 336051293,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.01243056,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "A5V1GjDPB6obABkN4ioKrnVjisKKFmYynWApeXt7tVKa",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "55dmSjy4Whjfqbfp8LwRduzTwz1fDeLu6aj8STqDXeiezZneNJwr2XiX3Qy7yWb2G2DL3d991ACD6sejNkQ7eH5Q",
+      "time": "2025-04-26 15:29:49 UTC",
+      "block_time": 1745681389,
+      "slot": 336051293,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.0020392799999999992,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "FytFGYCdLdsis9LYWzK6Cq4A6Qv8KYiSd3KBczowJC7R",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "55dmSjy4Whjfqbfp8LwRduzTwz1fDeLu6aj8STqDXeiezZneNJwr2XiX3Qy7yWb2G2DL3d991ACD6sejNkQ7eH5Q",
+      "time": "2025-04-26 15:29:49 UTC",
+      "block_time": 1745681389,
+      "slot": 336051293,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1500000.0,
+      "from": "3uxNepDbmkDNq6JhRja5Z8QwbTrfmkKP8AKZV5chYDGG",
+      "to": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "55dmSjy4Whjfqbfp8LwRduzTwz1fDeLu6aj8STqDXeiezZneNJwr2XiX3Qy7yWb2G2DL3d991ACD6sejNkQ7eH5Q",
+      "time": "2025-04-26 15:29:49 UTC",
+      "block_time": 1745681389,
+      "slot": 336051293,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1500000.0,
+      "from": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "to": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "XxksDRzx1KFVJpUzVCFDjRCXJcUzwbdTRYPmHQzZwmzYS6DptV8qAJxU2CGAXhxyPvWLPitFCAuPA6ASBG5beub",
+      "time": "2025-04-26 15:30:14 UTC",
+      "block_time": 1745681414,
+      "slot": 336051358,
+      "asset": "5Xbc27QAWa5v2SQKqM4rteoPyyEJ43FwEj1yH6iEnhR7",
+      "symbol": "5Xbc\u2026nhR7",
+      "amount": 0.001,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "AHUpG5MrW6LuFDDem91qX5VUh7E4ZL25nC8ikXqrdyhy",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "XxksDRzx1KFVJpUzVCFDjRCXJcUzwbdTRYPmHQzZwmzYS6DptV8qAJxU2CGAXhxyPvWLPitFCAuPA6ASBG5beub",
+      "time": "2025-04-26 15:30:14 UTC",
+      "block_time": 1745681414,
+      "slot": 336051358,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00203928,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "7Ak615yiVnu9L565PhvvZx3c9bkWaohE4sQ6gQXQ8TTr",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "XxksDRzx1KFVJpUzVCFDjRCXJcUzwbdTRYPmHQzZwmzYS6DptV8qAJxU2CGAXhxyPvWLPitFCAuPA6ASBG5beub",
+      "time": "2025-04-26 15:30:14 UTC",
+      "block_time": 1745681414,
+      "slot": 336051358,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.01243056,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "AHUpG5MrW6LuFDDem91qX5VUh7E4ZL25nC8ikXqrdyhy",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "XxksDRzx1KFVJpUzVCFDjRCXJcUzwbdTRYPmHQzZwmzYS6DptV8qAJxU2CGAXhxyPvWLPitFCAuPA6ASBG5beub",
+      "time": "2025-04-26 15:30:14 UTC",
+      "block_time": 1745681414,
+      "slot": 336051358,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1500000.0,
+      "from": "3uxNepDbmkDNq6JhRja5Z8QwbTrfmkKP8AKZV5chYDGG",
+      "to": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "XxksDRzx1KFVJpUzVCFDjRCXJcUzwbdTRYPmHQzZwmzYS6DptV8qAJxU2CGAXhxyPvWLPitFCAuPA6ASBG5beub",
+      "time": "2025-04-26 15:30:14 UTC",
+      "block_time": 1745681414,
+      "slot": 336051358,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1500000.0,
+      "from": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "to": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "2SkCkmX2Q8R7W7RDzgfc6ZFCmYgehmENw72sgTQLfNLHGupNdPDeNkW6S7qCNgYtintFcxhkBCsyf81XA9NSF2RJ",
+      "time": "2025-04-26 15:30:26 UTC",
+      "block_time": 1745681426,
+      "slot": 336051386,
+      "asset": "5Xbc27QAWa5v2SQKqM4rteoPyyEJ43FwEj1yH6iEnhR7",
+      "symbol": "5Xbc\u2026nhR7",
+      "amount": 0.001,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "J6VKBDRwYDHe7iv4ixn6SuLLY7iCcvTJzMyFNvwQLDh7",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "2SkCkmX2Q8R7W7RDzgfc6ZFCmYgehmENw72sgTQLfNLHGupNdPDeNkW6S7qCNgYtintFcxhkBCsyf81XA9NSF2RJ",
+      "time": "2025-04-26 15:30:26 UTC",
+      "block_time": 1745681426,
+      "slot": 336051386,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00203928,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "3H1besbZN5LRr5bVgMtDWWjGjZdTZw7m7Bzf3wfd1kKg",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "2SkCkmX2Q8R7W7RDzgfc6ZFCmYgehmENw72sgTQLfNLHGupNdPDeNkW6S7qCNgYtintFcxhkBCsyf81XA9NSF2RJ",
+      "time": "2025-04-26 15:30:26 UTC",
+      "block_time": 1745681426,
+      "slot": 336051386,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.01243056,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "J6VKBDRwYDHe7iv4ixn6SuLLY7iCcvTJzMyFNvwQLDh7",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "2SkCkmX2Q8R7W7RDzgfc6ZFCmYgehmENw72sgTQLfNLHGupNdPDeNkW6S7qCNgYtintFcxhkBCsyf81XA9NSF2RJ",
+      "time": "2025-04-26 15:30:26 UTC",
+      "block_time": 1745681426,
+      "slot": 336051386,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1226725.0,
+      "from": "3uxNepDbmkDNq6JhRja5Z8QwbTrfmkKP8AKZV5chYDGG",
+      "to": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "2SkCkmX2Q8R7W7RDzgfc6ZFCmYgehmENw72sgTQLfNLHGupNdPDeNkW6S7qCNgYtintFcxhkBCsyf81XA9NSF2RJ",
+      "time": "2025-04-26 15:30:26 UTC",
+      "block_time": 1745681426,
+      "slot": 336051386,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1226725.0,
+      "from": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "to": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "bR4YweLndnAAUX3DxwSfSqQNZcTgjdhnamLg35hF7tKzMnTPEzHvyAyQJtsAooKwgXY68tBuZzptc2R4aCqLz7H",
+      "time": "2025-04-26 15:31:11 UTC",
+      "block_time": 1745681471,
+      "slot": 336051498,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 21774.287483666,
+      "from": "BUvduFTd2sWFagCunBPLupG8fBTJqweLw9DuhruNFSCm",
+      "to": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "swap"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "bR4YweLndnAAUX3DxwSfSqQNZcTgjdhnamLg35hF7tKzMnTPEzHvyAyQJtsAooKwgXY68tBuZzptc2R4aCqLz7H",
+      "time": "2025-04-26 15:31:11 UTC",
+      "block_time": 1745681471,
+      "slot": 336051498,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 3264233.25,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "AVzP2GeRmqGphJsMxWoqjpUifPpCret7LqWhD8NWQK49",
+      "hop": 0,
+      "tags": [
+        "swap"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "bR4YweLndnAAUX3DxwSfSqQNZcTgjdhnamLg35hF7tKzMnTPEzHvyAyQJtsAooKwgXY68tBuZzptc2R4aCqLz7H",
+      "time": "2025-04-26 15:31:11 UTC",
+      "block_time": 1745681471,
+      "slot": 336051498,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1317146.75,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "CAPhoEse9xEH95XmdnJjYrZdNCA8xfUWdy3aWymHa1Vj",
+      "hop": 0,
+      "tags": [
+        "swap"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "bR4YweLndnAAUX3DxwSfSqQNZcTgjdhnamLg35hF7tKzMnTPEzHvyAyQJtsAooKwgXY68tBuZzptc2R4aCqLz7H",
+      "time": "2025-04-26 15:31:11 UTC",
+      "block_time": 1745681471,
+      "slot": 336051498,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1145344.972898,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "g184ttREuU9Ws1VBuqH2ez4eTtnTu9eV5s5FnUJKXdg",
+      "hop": 0,
+      "tags": [
+        "swap"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "bR4YweLndnAAUX3DxwSfSqQNZcTgjdhnamLg35hF7tKzMnTPEzHvyAyQJtsAooKwgXY68tBuZzptc2R4aCqLz7H",
+      "time": "2025-04-26 15:31:11 UTC",
+      "block_time": 1745681471,
+      "slot": 336051498,
+      "asset": "So11111111111111111111111111111111111111112",
+      "symbol": "WSOL",
+      "amount": 21774.287483666,
+      "from": "AVzP2GeRmqGphJsMxWoqjpUifPpCret7LqWhD8NWQK49",
+      "to": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "hop": 0,
+      "tags": [
+        "swap"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "bR4YweLndnAAUX3DxwSfSqQNZcTgjdhnamLg35hF7tKzMnTPEzHvyAyQJtsAooKwgXY68tBuZzptc2R4aCqLz7H",
+      "time": "2025-04-26 15:31:11 UTC",
+      "block_time": 1745681471,
+      "slot": 336051498,
+      "asset": "So11111111111111111111111111111111111111112",
+      "symbol": "WSOL",
+      "amount": 8815.313729023,
+      "from": "CAPhoEse9xEH95XmdnJjYrZdNCA8xfUWdy3aWymHa1Vj",
+      "to": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "hop": 0,
+      "tags": [
+        "swap"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "bR4YweLndnAAUX3DxwSfSqQNZcTgjdhnamLg35hF7tKzMnTPEzHvyAyQJtsAooKwgXY68tBuZzptc2R4aCqLz7H",
+      "time": "2025-04-26 15:31:11 UTC",
+      "block_time": 1745681471,
+      "slot": 336051498,
+      "asset": "So11111111111111111111111111111111111111112",
+      "symbol": "WSOL",
+      "amount": 7673.524,
+      "from": "g184ttREuU9Ws1VBuqH2ez4eTtnTu9eV5s5FnUJKXdg",
+      "to": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "hop": 0,
+      "tags": [
+        "swap"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "6EaaQftCuY4L4nYH4cMpEPD5Jmi7iUHrv4zTFxss8MA2",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "HzDvmD81gAiKePVzD6GUCUPDqR1JZjpDaEP631dfkHmZ",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "DKefz3zL6dvQpxkcgeiHpAPsZVaNqGmwL3a5WfQTSHrY",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "H7g2ZvkcHmwqq1NNN6WjqSceGyJPmViGpuZrTLv4TgRm",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "BjHMCCoHGZRiQwNPPgG9HEEjVK6kUXVgVVBxEuAW2YkY",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "CpQnWyQfqgsqH7pQyKa6GtoxFyZN8SHgCHtrn7zwbVR",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "HhDB5yG4fPfXAbdPcanZwTtb27frD13H39BPMjiCVdfK",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "Cu1K7NhMvmTLPSQCS2kq4AVT81kQHAXwQ2NNftLzCfLy",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "B8VEarayMgEUyWoZjJbjH6qFEsJLsoM2SfikAE5DCJk3",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "J6vHyisqTDnqHwMQVKSn8NgjXWb7QLESctG5DsHfLZi5",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "GunKYjmKmYiNF9Kehdb5ufdysMChDu5tDMX2vSS3VHqW",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "8Ac6KoXDU6dnkkMaxo8Qs2kHQGTYveFyyrvZ1qBLcfrN",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "5Mgc3LJL8cgtDk5HrffiQVy23VxGCDGLP8nPqyEXkgDb",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "EfMMwxhFbgGvg9cBah8emJvqWAM5VAagEUvfy6cErGw1",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "7G7ribdZQs1dYNf8ac2MKVbkh75eDCPFBzfPdfdxhS5k",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "9myKfs7mJ6vRzZVe1z2J5N5yxbCRv2thLWso9r5VCn6H",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "FUR8RFzaPXhQj5i84CN6Yz6w2fgJ3mrZPDS4KoVNNqzY",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "2tWcg64aCLLGzBQjk7mxvekNN2cnGUkLA36K2WoTaASA",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "4rPgNsJabn8KbYsjGou3L969VbiXLAMV1UymrXTAxkev",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "33nm3PcWvNaWH6o611SrSGFSdn7kojFjeBYifEDgHWa2kouTemowZWqYygmzuasFkvfMwVg2MMzFExgHPpqVg4P5",
+      "time": "2025-04-26 15:31:19 UTC",
+      "block_time": 1745681479,
+      "slot": 336051520,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1e-09,
+      "from": "5ifyfzJLkpThxrjvCmzTPRfpvUtBBkXLNb4URD7vq7Nm",
+      "to": "DuhGhso4WXpSPNvyRqDJWrAePfPkxGkrtckgU2oWsEju",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "3LcknBmavGUAMJvNMAc5xwsLqFaKs3vfguWsoTNYzpBv76B4ChiagitSHogpdMwWZpuKDV3a62uT4wXn2SvLZvGP",
+      "time": "2025-04-26 15:32:24 UTC",
+      "block_time": 1745681544,
+      "slot": 336051683,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 1211.38553016,
+      "from": "2eicbpitfJXDwqCuFAmPgDP7t2oUotnAzbGzRKLMgSLe",
+      "to": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "3LcknBmavGUAMJvNMAc5xwsLqFaKs3vfguWsoTNYzpBv76B4ChiagitSHogpdMwWZpuKDV3a62uT4wXn2SvLZvGP",
+      "time": "2025-04-26 15:32:24 UTC",
+      "block_time": 1745681544,
+      "slot": 336051683,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.01243056,
+      "from": "2eicbpitfJXDwqCuFAmPgDP7t2oUotnAzbGzRKLMgSLe",
+      "to": "BUwYjqeqKWLsS1Gtct4bTvpE6N32rDRcroimCSZ1HPkQ",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "3LcknBmavGUAMJvNMAc5xwsLqFaKs3vfguWsoTNYzpBv76B4ChiagitSHogpdMwWZpuKDV3a62uT4wXn2SvLZvGP",
+      "time": "2025-04-26 15:32:24 UTC",
+      "block_time": 1745681544,
+      "slot": 336051683,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00203928,
+      "from": "2eicbpitfJXDwqCuFAmPgDP7t2oUotnAzbGzRKLMgSLe",
+      "to": "G74rDSWwajbv3GiHhN6nXBFPE6xHwnSnqgSB2aJ485GD",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "3LcknBmavGUAMJvNMAc5xwsLqFaKs3vfguWsoTNYzpBv76B4ChiagitSHogpdMwWZpuKDV3a62uT4wXn2SvLZvGP",
+      "time": "2025-04-26 15:32:24 UTC",
+      "block_time": 1745681544,
+      "slot": 336051683,
+      "asset": "So11111111111111111111111111111111111111112",
+      "symbol": "WSOL",
+      "amount": 1211.4,
+      "from": "DD3AeAssFvjqTvRTrRAtpfjkBF8FpVKnFuwnMLN9haXD",
+      "to": "8oCX3kkgviLPxYGBfSt1kCKWVmHer1pHqutPTiBYnGpu",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "3LcknBmavGUAMJvNMAc5xwsLqFaKs3vfguWsoTNYzpBv76B4ChiagitSHogpdMwWZpuKDV3a62uT4wXn2SvLZvGP",
+      "time": "2025-04-26 15:32:24 UTC",
+      "block_time": 1745681544,
+      "slot": 336051683,
+      "asset": "So11111111111111111111111111111111111111112",
+      "symbol": "WSOL",
+      "amount": 1211.4,
+      "from": "8oCX3kkgviLPxYGBfSt1kCKWVmHer1pHqutPTiBYnGpu",
+      "to": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "3LcknBmavGUAMJvNMAc5xwsLqFaKs3vfguWsoTNYzpBv76B4ChiagitSHogpdMwWZpuKDV3a62uT4wXn2SvLZvGP",
+      "time": "2025-04-26 15:32:24 UTC",
+      "block_time": 1745681544,
+      "slot": 336051683,
+      "asset": "upkimiQcDJKbD2k2atEzAYzZAmANGdAf33qAAvmmAjV",
+      "symbol": "upki\u2026mAjV",
+      "amount": 0.001,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "BUwYjqeqKWLsS1Gtct4bTvpE6N32rDRcroimCSZ1HPkQ",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "4uG4fVWmxXuZXNxw2BLWfTFVFbU4aYoqJ6PTntcD2dvRG9wL8csJraZ1MXYK8HjLWp5Wc6k3bwSfgcK861KTigN7",
+      "time": "2025-04-26 15:37:30 UTC",
+      "block_time": 1745681850,
+      "slot": 336052464,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 39474.5,
+      "from": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "to": "4QsqugQcrCuSVzU9WjeLDoR6HaaSZtMEZr5JCyxwHgCV",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "3aKXh1kHRYhCbkugASp18jgq2Az7MFJCo7ar3ryPUrDx3hhVvb87fprN7ZDcqipVSgMctavP7Yjbthy7omNbuxgH",
+      "time": "2025-04-26 17:38:33 UTC",
+      "block_time": 1745689113,
+      "slot": 336070825,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.487,
+      "from": "4QsqugQcrCuSVzU9WjeLDoR6HaaSZtMEZr5JCyxwHgCV",
+      "to": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "64pkpFCRGMLhYxZ1mCEMJjgxMpDBiByYbsW1dbQQYR6NtYeMpc8raxZ4LZYFZgVisQDnBLAMDdJjwvaHnPmPeNZi",
+      "time": "2025-04-27 13:27:08 UTC",
+      "block_time": 1745760428,
+      "slot": 336250993,
+      "asset": "CPuXZezthZvywadmNEAqDvG3Bw2jmVBcP7hN5J1MDcXS",
+      "symbol": "CPuX\u2026DcXS",
+      "amount": 1.0,
+      "from": "EF6W8wukbnjeKBVi5fuLq7QQL6RTuzyRU9ZFUBMUKk5H",
+      "to": "C1QyPYoWQiueqhtLeaG5Nhkv1LJ8oweBNCbfGJ3LprYT",
+      "hop": 0,
+      "tags": [],
+      "via": "instruction"
+    },
+    {
+      "signature": "64pkpFCRGMLhYxZ1mCEMJjgxMpDBiByYbsW1dbQQYR6NtYeMpc8raxZ4LZYFZgVisQDnBLAMDdJjwvaHnPmPeNZi",
+      "time": "2025-04-27 13:27:08 UTC",
+      "block_time": 1745760428,
+      "slot": 336250993,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00203928,
+      "from": "4qK4Snf6P8JrHasiykdHJvkC7pDNE1i76CXKEGsxyS71",
+      "to": "136XavCCwi1WjB8NEfBRsQ14365ht6ryip4e4VwQVAFY",
+      "hop": 0,
+      "tags": [
+        "inferred-balance"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "25njv4gjV6V2jNyzW4x7ZiA3nCedifRRVWxJTa55sRYs7VVarcKJrTSnYf4zAcyLLUPJn7XKD7eFSdV6FBzNYMXg",
+      "time": "2025-05-09 20:16:40 UTC",
+      "block_time": 1746821800,
+      "slot": 338937911,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.01243056,
+      "from": "BUwYjqeqKWLsS1Gtct4bTvpE6N32rDRcroimCSZ1HPkQ",
+      "to": "2eicbpitfJXDwqCuFAmPgDP7t2oUotnAzbGzRKLMgSLe",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "25njv4gjV6V2jNyzW4x7ZiA3nCedifRRVWxJTa55sRYs7VVarcKJrTSnYf4zAcyLLUPJn7XKD7eFSdV6FBzNYMXg",
+      "time": "2025-05-09 20:16:40 UTC",
+      "block_time": 1746821800,
+      "slot": 338937911,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00203928,
+      "from": "G74rDSWwajbv3GiHhN6nXBFPE6xHwnSnqgSB2aJ485GD",
+      "to": "8eFGC31tJWT6k1yydkMKbH511LcmhYjUsi7PdbiawJXv",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "25njv4gjV6V2jNyzW4x7ZiA3nCedifRRVWxJTa55sRYs7VVarcKJrTSnYf4zAcyLLUPJn7XKD7eFSdV6FBzNYMXg",
+      "time": "2025-05-09 20:16:40 UTC",
+      "block_time": 1746821800,
+      "slot": 338937911,
+      "asset": "So11111111111111111111111111111111111111112",
+      "symbol": "WSOL",
+      "amount": 1214.904074373,
+      "from": "rektbdF5r7HnWrPDRvD76pC1V9rVfaGmbSY3Dsrj8Kx",
+      "to": "8oCX3kkgviLPxYGBfSt1kCKWVmHer1pHqutPTiBYnGpu",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "25njv4gjV6V2jNyzW4x7ZiA3nCedifRRVWxJTa55sRYs7VVarcKJrTSnYf4zAcyLLUPJn7XKD7eFSdV6FBzNYMXg",
+      "time": "2025-05-09 20:16:40 UTC",
+      "block_time": 1746821800,
+      "slot": 338937911,
+      "asset": "So11111111111111111111111111111111111111112",
+      "symbol": "WSOL",
+      "amount": 1214.904074373,
+      "from": "8oCX3kkgviLPxYGBfSt1kCKWVmHer1pHqutPTiBYnGpu",
+      "to": "DD3AeAssFvjqTvRTrRAtpfjkBF8FpVKnFuwnMLN9haXD",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "25njv4gjV6V2jNyzW4x7ZiA3nCedifRRVWxJTa55sRYs7VVarcKJrTSnYf4zAcyLLUPJn7XKD7eFSdV6FBzNYMXg",
+      "time": "2025-05-09 20:16:40 UTC",
+      "block_time": 1746821800,
+      "slot": 338937911,
+      "asset": "upkimiQcDJKbD2k2atEzAYzZAmANGdAf33qAAvmmAjV",
+      "symbol": "upki\u2026mAjV",
+      "amount": 0.001,
+      "from": "BUwYjqeqKWLsS1Gtct4bTvpE6N32rDRcroimCSZ1HPkQ",
+      "to": "rektbdF5r7HnWrPDRvD76pC1V9rVfaGmbSY3Dsrj8Kx",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "2s9kiyCRJW3eDnMQS6ibyknN5d2Erp4XvKx861Qx3mY3hnSMbWQUEjUn4ogwuDy1CubFy2MKbxQnLT1N6a1yREPr",
+      "time": "2025-05-09 21:14:28 UTC",
+      "block_time": 1746825268,
+      "slot": 338946708,
+      "asset": "5Xbc27QAWa5v2SQKqM4rteoPyyEJ43FwEj1yH6iEnhR7",
+      "symbol": "5Xbc\u2026nhR7",
+      "amount": 0.001,
+      "from": "J6VKBDRwYDHe7iv4ixn6SuLLY7iCcvTJzMyFNvwQLDh7",
+      "to": "rektbdF5r7HnWrPDRvD76pC1V9rVfaGmbSY3Dsrj8Kx",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "2s9kiyCRJW3eDnMQS6ibyknN5d2Erp4XvKx861Qx3mY3hnSMbWQUEjUn4ogwuDy1CubFy2MKbxQnLT1N6a1yREPr",
+      "time": "2025-05-09 21:14:28 UTC",
+      "block_time": 1746825268,
+      "slot": 338946708,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00203928,
+      "from": "3H1besbZN5LRr5bVgMtDWWjGjZdTZw7m7Bzf3wfd1kKg",
+      "to": "rektbdF5r7HnWrPDRvD76pC1V9rVfaGmbSY3Dsrj8Kx",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "2s9kiyCRJW3eDnMQS6ibyknN5d2Erp4XvKx861Qx3mY3hnSMbWQUEjUn4ogwuDy1CubFy2MKbxQnLT1N6a1yREPr",
+      "time": "2025-05-09 21:14:28 UTC",
+      "block_time": 1746825268,
+      "slot": 338946708,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00203928,
+      "from": "J6VKBDRwYDHe7iv4ixn6SuLLY7iCcvTJzMyFNvwQLDh7",
+      "to": "HbnjKTmiiBBUtrxqJNudW42aTkxHvvSMFNHzmLTcr8W7",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "2s9kiyCRJW3eDnMQS6ibyknN5d2Erp4XvKx861Qx3mY3hnSMbWQUEjUn4ogwuDy1CubFy2MKbxQnLT1N6a1yREPr",
+      "time": "2025-05-09 21:14:28 UTC",
+      "block_time": 1746825268,
+      "slot": 338946708,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1228504.7813,
+      "from": "rektbdF5r7HnWrPDRvD76pC1V9rVfaGmbSY3Dsrj8Kx",
+      "to": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "2s9kiyCRJW3eDnMQS6ibyknN5d2Erp4XvKx861Qx3mY3hnSMbWQUEjUn4ogwuDy1CubFy2MKbxQnLT1N6a1yREPr",
+      "time": "2025-05-09 21:14:28 UTC",
+      "block_time": 1746825268,
+      "slot": 338946708,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1228504.7813,
+      "from": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "to": "3uxNepDbmkDNq6JhRja5Z8QwbTrfmkKP8AKZV5chYDGG",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "5BU7g7yPwZN4sf4qshJ8MABgFf16qcGYSaUyU9cv7cErxfKWnJevidHem7abPpxNnJifn5AQiL8nMsJfjUe1QqkP",
+      "time": "2025-05-09 21:20:43 UTC",
+      "block_time": 1746825643,
+      "slot": 338947661,
+      "asset": "5Xbc27QAWa5v2SQKqM4rteoPyyEJ43FwEj1yH6iEnhR7",
+      "symbol": "5Xbc\u2026nhR7",
+      "amount": 0.001,
+      "from": "A5V1GjDPB6obABkN4ioKrnVjisKKFmYynWApeXt7tVKa",
+      "to": "rektbdF5r7HnWrPDRvD76pC1V9rVfaGmbSY3Dsrj8Kx",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "5BU7g7yPwZN4sf4qshJ8MABgFf16qcGYSaUyU9cv7cErxfKWnJevidHem7abPpxNnJifn5AQiL8nMsJfjUe1QqkP",
+      "time": "2025-05-09 21:20:43 UTC",
+      "block_time": 1746825643,
+      "slot": 338947661,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.01243056,
+      "from": "A5V1GjDPB6obABkN4ioKrnVjisKKFmYynWApeXt7tVKa",
+      "to": "rektbdF5r7HnWrPDRvD76pC1V9rVfaGmbSY3Dsrj8Kx",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "5BU7g7yPwZN4sf4qshJ8MABgFf16qcGYSaUyU9cv7cErxfKWnJevidHem7abPpxNnJifn5AQiL8nMsJfjUe1QqkP",
+      "time": "2025-05-09 21:20:43 UTC",
+      "block_time": 1746825643,
+      "slot": 338947661,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00203928,
+      "from": "FytFGYCdLdsis9LYWzK6Cq4A6Qv8KYiSd3KBczowJC7R",
+      "to": "3GAu8zG1bLHEd2K5JUvysEjLSkfTw4aXYCFaUcQCYsA2",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "5BU7g7yPwZN4sf4qshJ8MABgFf16qcGYSaUyU9cv7cErxfKWnJevidHem7abPpxNnJifn5AQiL8nMsJfjUe1QqkP",
+      "time": "2025-05-09 21:20:43 UTC",
+      "block_time": 1746825643,
+      "slot": 338947661,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1502177.043378,
+      "from": "rektbdF5r7HnWrPDRvD76pC1V9rVfaGmbSY3Dsrj8Kx",
+      "to": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "5BU7g7yPwZN4sf4qshJ8MABgFf16qcGYSaUyU9cv7cErxfKWnJevidHem7abPpxNnJifn5AQiL8nMsJfjUe1QqkP",
+      "time": "2025-05-09 21:20:43 UTC",
+      "block_time": 1746825643,
+      "slot": 338947661,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1502177.043378,
+      "from": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "to": "3uxNepDbmkDNq6JhRja5Z8QwbTrfmkKP8AKZV5chYDGG",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "66Z7MfipqYc7T8npbxVqH3BGg2rNPoxYhr6MQiJLC7oBFhQHCNkwGCKMMJDew7mgpxE5fwJiMjGWDogz4v3kyt7H",
+      "time": "2025-05-09 21:21:12 UTC",
+      "block_time": 1746825672,
+      "slot": 338947733,
+      "asset": "5Xbc27QAWa5v2SQKqM4rteoPyyEJ43FwEj1yH6iEnhR7",
+      "symbol": "5Xbc\u2026nhR7",
+      "amount": 0.001,
+      "from": "8RxGDD1ZZBxm1ULFifGc3zxvcaUeaPjjB5zoM4eszyDt",
+      "to": "rektbdF5r7HnWrPDRvD76pC1V9rVfaGmbSY3Dsrj8Kx",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "66Z7MfipqYc7T8npbxVqH3BGg2rNPoxYhr6MQiJLC7oBFhQHCNkwGCKMMJDew7mgpxE5fwJiMjGWDogz4v3kyt7H",
+      "time": "2025-05-09 21:21:12 UTC",
+      "block_time": 1746825672,
+      "slot": 338947733,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00203928,
+      "from": "6oECoZvfiw6NT3X1hyitvmCMYL5z8e3FAS2MunnaAeyC",
+      "to": "rektbdF5r7HnWrPDRvD76pC1V9rVfaGmbSY3Dsrj8Kx",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "66Z7MfipqYc7T8npbxVqH3BGg2rNPoxYhr6MQiJLC7oBFhQHCNkwGCKMMJDew7mgpxE5fwJiMjGWDogz4v3kyt7H",
+      "time": "2025-05-09 21:21:12 UTC",
+      "block_time": 1746825672,
+      "slot": 338947733,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1502177.296422,
+      "from": "rektbdF5r7HnWrPDRvD76pC1V9rVfaGmbSY3Dsrj8Kx",
+      "to": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "66Z7MfipqYc7T8npbxVqH3BGg2rNPoxYhr6MQiJLC7oBFhQHCNkwGCKMMJDew7mgpxE5fwJiMjGWDogz4v3kyt7H",
+      "time": "2025-05-09 21:21:12 UTC",
+      "block_time": 1746825672,
+      "slot": 338947733,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1502177.296422,
+      "from": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "to": "3uxNepDbmkDNq6JhRja5Z8QwbTrfmkKP8AKZV5chYDGG",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "55AMn6Z7yQE94KPMrsm2PaBuZF3R67MZtPXNdm72UxgaRA5FaWAL6nR4RF54kHbxapaKtN1hzjwcJonjLbqyZ3Kr",
+      "time": "2025-05-09 21:22:44 UTC",
+      "block_time": 1746825764,
+      "slot": 338947966,
+      "asset": "5Xbc27QAWa5v2SQKqM4rteoPyyEJ43FwEj1yH6iEnhR7",
+      "symbol": "5Xbc\u2026nhR7",
+      "amount": 0.001,
+      "from": "AHUpG5MrW6LuFDDem91qX5VUh7E4ZL25nC8ikXqrdyhy",
+      "to": "rektbdF5r7HnWrPDRvD76pC1V9rVfaGmbSY3Dsrj8Kx",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "55AMn6Z7yQE94KPMrsm2PaBuZF3R67MZtPXNdm72UxgaRA5FaWAL6nR4RF54kHbxapaKtN1hzjwcJonjLbqyZ3Kr",
+      "time": "2025-05-09 21:22:44 UTC",
+      "block_time": 1746825764,
+      "slot": 338947966,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00203928,
+      "from": "7Ak615yiVnu9L565PhvvZx3c9bkWaohE4sQ6gQXQ8TTr",
+      "to": "rektbdF5r7HnWrPDRvD76pC1V9rVfaGmbSY3Dsrj8Kx",
+      "hop": 0,
+      "tags": [
+        "inferred-balance",
+        "loopscale"
+      ],
+      "via": "balance"
+    },
+    {
+      "signature": "55AMn6Z7yQE94KPMrsm2PaBuZF3R67MZtPXNdm72UxgaRA5FaWAL6nR4RF54kHbxapaKtN1hzjwcJonjLbqyZ3Kr",
+      "time": "2025-05-09 21:22:44 UTC",
+      "block_time": 1746825764,
+      "slot": 338947966,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1502177.226026,
+      "from": "rektbdF5r7HnWrPDRvD76pC1V9rVfaGmbSY3Dsrj8Kx",
+      "to": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "55AMn6Z7yQE94KPMrsm2PaBuZF3R67MZtPXNdm72UxgaRA5FaWAL6nR4RF54kHbxapaKtN1hzjwcJonjLbqyZ3Kr",
+      "time": "2025-05-09 21:22:44 UTC",
+      "block_time": 1746825764,
+      "slot": 338947966,
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "amount": 1502177.226026,
+      "from": "6tv6XYnXUFjLSaAeap4T1GQusYeEw3nK6KTcVyyHf3ns",
+      "to": "3uxNepDbmkDNq6JhRja5Z8QwbTrfmkKP8AKZV5chYDGG",
+      "hop": 0,
+      "tags": [
+        "loopscale"
+      ],
+      "via": "instruction"
+    },
+    {
+      "signature": "3Q9j77iQ1xFBGm5MmZgJnWWZ7ZYzTCqwL1G4edPtUxv8x5RN8u3zP3dFHVBgKW4iUY9MWi7xyrmskaEUXE6QyrGn",
+      "time": "2025-05-21 18:48:46 UTC",
+      "block_time": 1747853326,
+      "slot": 341547073,
+      "asset": "SOL",
+      "symbol": "SOL",
+      "amount": 0.00203928,
+      "from": "7Ch25aqC2UTwVLaYYYKDVuVzURmQTepNdH7FJ7btXCBD",
+      "to": "A5Q66F9rZtEo4TyGnSjEy4dfWumyC9ZkwqLc1qEWjSas",
+      "hop": 0,
+      "tags": [
+        "inferred-balance"
+      ],
+      "via": "balance"
+    }
+  ]
+}

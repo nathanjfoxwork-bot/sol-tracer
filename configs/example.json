@@ -1,0 +1,29 @@
+{
+  "_comment": "Copy and edit. kind is account or program. subscribe is logs (recommended) and/or account. Thresholds are reviewable alert policies, not automated actions.",
+  "disclaimer": "Alerts only. This monitor never signs, freezes, transfers, or notifies an external service. It is an investigation aid and does not guarantee safety. Keep alerts separate from automated action.",
+  "watch": [
+    {
+      "address": "REPLACE_WITH_VAULT_OR_TREASURY",
+      "kind": "account",
+      "label": "My protocol vault",
+      "subscribe": "logs"
+    }
+  ],
+  "rules": {
+    "min_outflow_sol": 100,
+    "min_outflow_token": 100000,
+    "window_minutes": 15,
+    "window_pct_of_balance": 10,
+    "alert_unknown_recipient": true,
+    "alert_cex": true,
+    "alert_bridge": true,
+    "ignore_self": true,
+    "ignore_swap_intermediates": true,
+    "ignore_wraps": true
+  },
+  "known_recipients": [],
+  "trace_on_alert": false,
+  "trace_max_hops": 1,
+  "trace_only_first": true,
+  "alerts_log": "alerts/alerts.jsonl"
+}
